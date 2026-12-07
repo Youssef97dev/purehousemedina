@@ -17,9 +17,9 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Where to Stay in Marrakech Medina: How to Choose a Riad",
+    metaTitle: "Where to Stay in Marrakech Medina: Neighborhood & Riad Guide | Pure House",
     metaDescription:
-      "Discover where to stay in the Marrakech Medina. Learn how to choose the right riad, compare top neighborhoods, and experience adult-only calm at Pure House.",
+      "Compare Marrakech Medina neighborhoods (Mouassine, Kasbah, Jemaa el-Fna, Riad Zitoun) and 6 practical criteria for choosing a quiet, authentic luxury riad.",
     targetKeywords: [
       "where to stay in the marrakech medina",
       "how to choose the right riad",
@@ -35,7 +35,7 @@ export const whereToStayMedinaBlogData = {
       { name: "Home", url: "https://purehousemarrakech.com/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
+        url: "https://purehousemarrakech.com/blog/",
       },
       {
         name: "Where to Stay in Marrakech Medina",
@@ -389,7 +389,7 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Où Dormir dans la Médina de Marrakech : Choisir son Riad",
+    metaTitle: "Où Dormir dans la Médina de Marrakech : Choisir son Riad | Pure House",
     metaDescription:
       "Où loger dans la Médina de Marrakech ? Découvrez notre guide complet pour choisir le riad idéal, comparer les quartiers et savourer le calme adults-only de Pure House.",
     targetKeywords: [
@@ -407,7 +407,7 @@ export const whereToStayMedinaBlogData = {
       { name: "Accueil", url: "https://purehousemarrakech.com/fr/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/fr/blog/ou-loger-medina-marrakech-choisir-riad/",
+        url: "https://purehousemarrakech.com/fr/blog/",
       },
       {
         name: "Où Dormir dans la Médina",
@@ -764,7 +764,7 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Dónde Alojarse en la Medina de Marrakech: Elegir Riad",
+    metaTitle: "Dónde Alojarse en la Medina de Marrakech: Guía de Riads | Pure House",
     metaDescription:
       "Descubre dónde alojarte en la Medina de Marrakech. Guía para elegir el riad adecuado, mejores barrios y la serenidad sólo para adultos de Pure House.",
     targetKeywords: [
@@ -782,7 +782,7 @@ export const whereToStayMedinaBlogData = {
       { name: "Inicio", url: "https://purehousemarrakech.com/es/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/es/blog/donde-alojarse-medina-marrakech-elegir-riad/",
+        url: "https://purehousemarrakech.com/es/blog/",
       },
       {
         name: "Dónde Alojarse en la Medina",

@@ -5,25 +5,27 @@ import Intro from "./components/Intro";
 import Ameneties from "./components/Ameneties";
 import RoomBookingCTA from "@/components/RoomBookingCTA";
 import WhyBookDirect from "@/components/WhyBookDirect";
+import { getRoomJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
-  title: "Deluxe Rooms | Luxury Boutique Riad in Marrakech",
+  title: {
+    absolute: "Deluxe King Rooms in Marrakech Medina (From €280) | Pure House",
+  },
   description:
-    "Relax in our Deluxe Rooms at Pure House, a luxury adults-only riad in the Marrakech Medina. Enjoy king-size beds, traditional tadelakt bathrooms, and romantic Moroccan decor.",
+    "Spacious Deluxe Rooms in our adults-only Marrakech Medina riad. Plush king bed, artisanal tadelakt walk-in shower, quiet AC & complimentary breakfast. Reserve direct.",
   alternates: {
     canonical: "https://purehousemarrakech.com/deluxe/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/deluxe/",
-      "fr-FR": "https://purehousemarrakech.com/fr/deluxe/",
-      "es-ES": "https://purehousemarrakech.com/es/deluxe/",
+      en: "https://purehousemarrakech.com/deluxe/",
+      fr: "https://purehousemarrakech.com/fr/deluxe/",
+      es: "https://purehousemarrakech.com/es/deluxe/",
       "x-default": "https://purehousemarrakech.com/deluxe/",
     },
   },
   openGraph: {
-    title:
-      "Deluxe Rooms | Luxury Boutique Riad in Marrakech | Pure House Medina",
+    title: "Deluxe King Rooms in Marrakech Medina (From €280) | Pure House",
     description:
-      "Relax in our Deluxe Rooms at Pure House, a luxury adults-only riad in the Marrakech Medina. Enjoy king-size beds, traditional tadelakt bathrooms, and romantic Moroccan decor.",
+      "Spacious Deluxe Rooms in our adults-only Marrakech Medina riad. Plush king bed, artisanal tadelakt walk-in shower, quiet AC & complimentary breakfast.",
     url: "https://purehousemarrakech.com/deluxe/",
     siteName: "Pure House Marrakech",
     images: [
@@ -78,35 +80,36 @@ const benefits = [
 ];
 
 const page = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HotelRoom",
-    name: "Luxury Deluxe Room in Marrakech Boutique Hotel",
-    description:
-      "Relax in our spacious Deluxe Rooms featuring king-size beds, traditional Moroccan tadelakt bathrooms, and romantic boutique decor.",
+  const jsonLd = getRoomJsonLd({
     url: "https://purehousemarrakech.com/deluxe/",
-    bed: {
-      "@type": "BedDetails",
-      typeOfBed: "deluxe",
-      numberOfBeds: "1",
-    },
-    occupancy: {
-      "@type": "QuantitativeValue",
-      value: 2,
-    },
-    image: [
-      "https://purehousemarrakech.com/images/luxury-deluxe-room-boutique-hotel-marrakech.webp",
+    name: "Deluxe Room — Pure House Marrakech",
+    description:
+      "Spacious Deluxe Rooms featuring king-size beds, traditional Moroccan tadelakt bathrooms, air conditioning, and romantic boutique decor.",
+    bedType: "King",
+    numberOfBeds: 1,
+    maxOccupancy: 2,
+    priceEur: 280,
+    image: "/images/luxury-deluxe-room-boutique-hotel-marrakech.webp",
+    amenities: [
+      "King size bed",
+      "Private bathroom with walk-in shower",
+      "Free Wi-Fi",
+      "Individually controlled air conditioning",
+      "In-room safe",
     ],
-  };
+    homeName: "Home",
+    homeUrl: "https://purehousemarrakech.com/",
+    roomCrumbName: "Deluxe Rooms",
+  });
   return (
     <div className="relative flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd),
+          __html: safeJsonLdReplacer(jsonLd),
         }}
       />
-      <Navbar path="/fr/deluxe" second_path={"/es/deluxe"} change={true} />
+      <Navbar en_path="/deluxe/" path="/fr/deluxe/" second_path="/es/deluxe/" change={true} />
       <Intro />
       <RoomBookingCTA
         roomName="Deluxe Room"
@@ -123,7 +126,7 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
-      <Footer path="/fr/deluxe" second_path={"/es/deluxe"} />
+      <Footer en_path="/deluxe/" path="/fr/deluxe/" second_path="/es/deluxe/" />
     </div>
   );
 };

@@ -521,23 +521,12 @@ sitePages.forEach((page) => {
   xml += `    <lastmod>${lastmod}</lastmod>\n`;
   xml += `    <priority>${page.priority}</priority>\n`;
 
-  // Loop through the images on that specific page
+  // Loop through the images on that specific page (current Google Image Sitemap spec: image:loc only)
   page.images.forEach((item) => {
     xml += `    <image:image>\n`;
-    xml += `      <image:loc>${DOMAIN}${item.image}</image:loc>\n`;
-
-    // Safely escape the alt text
-    const captions = ["Pure House Medina Adults Only"];
-    const tags = captions.join(" | ");
-    const safeCaption = escapeXML(`${item.alt} | ${tags}`);
-    xml += `      <image:caption>${safeCaption}</image:caption>\n`;
-
-    // Safely escape the title (or fallback to alt)
-    const rawTitle = item.title ? item.title : item.alt;
-    const safeTitle = escapeXML(rawTitle);
-    xml += `      <image:title>${safeTitle}</image:title>\n`;
-    xml += `      <image:geo_location>Marrakech, Morocco</image:geo_location>\n`;
-    xml += `      <image:license>${DOMAIN}/license.html</image:license>\n`;
+    xml += `      <image:loc>${escapeXML(
+      `${DOMAIN}${item.image}`
+    )}</image:loc>\n`;
     xml += `    </image:image>\n`;
   });
 

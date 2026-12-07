@@ -2,15 +2,17 @@ import React from "react";
 import Loader from "./components/Loader";
 
 export const metadata = {
-  title: "Meilleur Riad de Luxe pour Adultes à Marrakech Médina",
+  title: {
+    absolute: "Riad Réservé aux Adultes à Marrakech pour Couples | Pure House",
+  },
   description:
-    "Évadez-vous au Pure House Marrakech, un riad de luxe exclusif réservé aux adultes dans la Médina. Réservez votre retraite romantique en couple avec piscines paisibles et suites de charme.",
+    "Sanctuaire 18+ sans enfants dans la Médina de Marrakech. Piscine paisible dans le patio, dîners romantiques sur le rooftop, hammam privé et suites pour couples.",
   alternates: {
     canonical: "https://purehousemarrakech.com/fr/adults-only/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/adults-only/",
-      "fr-FR": "https://purehousemarrakech.com/fr/adults-only/",
-      "es-ES": "https://purehousemarrakech.com/es/solo-adultos/",
+      en: "https://purehousemarrakech.com/adults-only/",
+      fr: "https://purehousemarrakech.com/fr/adults-only/",
+      es: "https://purehousemarrakech.com/es/solo-adultos/",
       "x-default": "https://purehousemarrakech.com/adults-only/",
     },
   },

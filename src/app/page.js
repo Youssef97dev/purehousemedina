@@ -3,10 +3,10 @@ import { getHomeJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
   title: {
-    absolute: "Adults-Only Luxury Riad in Marrakech Medina | Pure House",
+    absolute: "Pure House Marrakech — Adults-Only Luxury Riad in the Medina",
   },
   description:
-    "Experience Pure House, a luxury adults-only boutique riad in Marrakech Medina near Jemaa el-Fna. Relax by the courtyard pool and scenic rooftop terrace.",
+    "Stay 5 minutes from Jemaa el-Fna at Pure House Marrakech (4.9★). Adults-only boutique riad with courtyard pool, private hammam, rooftop terrace & direct rates from €230.",
   alternates: {
     canonical: "https://purehousemarrakech.com/",
     languages: {
@@ -17,9 +17,9 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "Adults-Only Luxury Riad in Marrakech Medina | Pure House",
+    title: "Pure House Marrakech — Adults-Only Luxury Riad in the Medina",
     description:
-      "Experience Pure House, a luxury adults-only boutique riad in Marrakech Medina near Jemaa el-Fna. Relax by the courtyard pool and scenic rooftop terrace.",
+      "Stay 5 minutes from Jemaa el-Fna at Pure House Marrakech. Adults-only boutique riad with courtyard pool, private hammam, rooftop terrace & direct rates from €230.",
     url: "https://purehousemarrakech.com/",
     siteName: "Pure House Marrakech",
     locale: "en_US",

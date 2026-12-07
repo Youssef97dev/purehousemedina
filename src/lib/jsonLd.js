@@ -1,4 +1,4 @@
-/**
+﻿/**
  * JSON-LD Structured Data Generator for Pure House Marrakech
  * Creates a single unified @graph containing Organization, WebSite, Hotel, BreadcrumbList, and FAQPage.
  * Validated against Schema.org and Google Rich Results guidelines.
@@ -7,6 +7,7 @@
 import { homeContent } from "@/data/homeContent";
 import { newYearBlogData } from "@/data/newYearBlogData";
 import { whereToStayMedinaBlogData } from "@/data/whereToStayMedinaBlogData";
+import { blogIndexData } from "@/data/blogIndexData";
 
 export function safeJsonLdReplacer(data) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
@@ -146,7 +147,7 @@ export function getHomeJsonLd(locale = "en") {
           value: true,
         },
       ],
-      priceRange: "From €230 per night",
+      priceRange: "From â‚¬230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       aggregateRating: {
@@ -161,21 +162,7 @@ export function getHomeJsonLd(locale = "en") {
       },
     },
 
-    // 4. BreadcrumbList
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${localizedUrl}#breadcrumb`,
-      itemListElement: [
-        {
-          "@type": "ListItem",
-          position: 1,
-          name: content.breadcrumbHome,
-          item: localizedUrl,
-        },
-      ],
-    },
-
-    // 5. FAQPage
+    // 4. FAQPage (Note: Google retired FAQ rich results in May 2026; retained only for semantic parity with visible FAQs)
     {
       "@type": "FAQPage",
       "@id": `${localizedUrl}#faq`,
@@ -274,7 +261,7 @@ export function getNewYearBlogJsonLd(locale = "en") {
       },
       hasMap: "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
       availableLanguage: ["English", "French", "Spanish"],
-      priceRange: "From €230 per night",
+      priceRange: "From â‚¬230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       parentOrganization: {
@@ -416,7 +403,7 @@ export function getWhereToStayBlogJsonLd(locale = "en") {
       },
       hasMap: "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
       availableLanguage: ["English", "French", "Spanish"],
-      priceRange: "From €230 per night",
+      priceRange: "From â‚¬230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       parentOrganization: {
@@ -470,5 +457,378 @@ export function getWhereToStayBlogJsonLd(locale = "en") {
   return {
     "@context": "https://schema.org",
     "@graph": graph,
+  };
+}
+
+export function getBlogIndexJsonLd(locale = "en") {
+  const content = blogIndexData[locale] || blogIndexData.en;
+  const baseUrl = "https://purehousemarrakech.com";
+  const pageUrl = content.canonicalUrl;
+
+  const faqEntities = (content.faqItems || []).map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  }));
+
+  const blogPostEntities = content.articles.map((post) => ({
+    "@type": "BlogPosting",
+    "@id": `${baseUrl}${post.slug}#article`,
+    headline: post.title,
+    description: post.excerpt,
+    url: `${baseUrl}${post.slug}`,
+    image: `${baseUrl}${post.image}`,
+    inLanguage: post.lang,
+    datePublished: post.dateIso,
+    dateModified: post.dateIso,
+    author: {
+      "@type": "Person",
+      name: "Sara",
+      jobTitle: "Host & Co-founder",
+      worksFor: {
+        "@id": `${baseUrl}/#organization`,
+      },
+    },
+    publisher: {
+      "@id": `${baseUrl}/#organization`,
+    },
+  }));
+
+  const graph = [
+    {
+      "@type": "Organization",
+      "@id": `${baseUrl}/#organization`,
+      name: "Pure House Marrakech",
+      url: baseUrl,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${baseUrl}/#logo`,
+        url: `${baseUrl}/riad/riad-logo-gray.png`,
+        caption: "Pure House Marrakech",
+      },
+      sameAs: [
+        "https://www.instagram.com/pure_house_marrakech",
+        "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
+      ],
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: "+212682225235",
+          contactType: "reservations",
+          availableLanguage: ["en", "fr", "es"],
+        },
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${baseUrl}/#website`,
+      url: baseUrl,
+      name: "Pure House Marrakech",
+      description: "Adults-Only Luxury Riad in the Marrakech Medina",
+      publisher: {
+        "@id": `${baseUrl}/#organization`,
+      },
+      inLanguage: ["en", "fr", "es"],
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": pageUrl,
+      url: pageUrl,
+      name: content.metaTitle,
+      description: content.metaDescription,
+      isPartOf: {
+        "@id": `${baseUrl}/#website`,
+      },
+      breadcrumb: {
+        "@id": `${pageUrl}#breadcrumb`,
+      },
+      inLanguage: locale,
+    },
+    {
+      "@type": "Blog",
+      "@id": `${pageUrl}#blog`,
+      name: content.h1,
+      description: content.metaDescription,
+      url: pageUrl,
+      publisher: {
+        "@id": `${baseUrl}/#organization`,
+      },
+      inLanguage: locale,
+      blogPost: blogPostEntities,
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
+      itemListElement: content.breadcrumbs.map((crumb, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: crumb.name,
+        item: crumb.url,
+      })),
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      mainEntity: faqEntities,
+    },
+  ];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  };
+}
+
+export function getRoomJsonLd({
+  url,
+  name,
+  description,
+  bedType,
+  numberOfBeds = 1,
+  maxOccupancy = 2,
+  priceEur,
+  image,
+  amenities = [],
+  homeName,
+  homeUrl,
+  roomCrumbName,
+}) {
+  const baseUrl = "https://purehousemarrakech.com";
+  const imageList = (Array.isArray(image) ? image : [image]).map((img) =>
+    img.startsWith("http") ? img : `${baseUrl}${img}`
+  );
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HotelRoom",
+        "@id": `${url}#room`,
+        name,
+        description,
+        url,
+        image: imageList,
+        bed: {
+          "@type": "BedDetails",
+          typeOfBed: bedType,
+          numberOfBeds,
+        },
+        occupancy: {
+          "@type": "QuantitativeValue",
+          maxValue: maxOccupancy,
+        },
+        ...(amenities.length > 0
+          ? {
+              amenityFeature: amenities.map((amenityName) => ({
+                "@type": "LocationFeatureSpecification",
+                name: amenityName,
+                value: true,
+              })),
+            }
+          : {}),
+        ...(priceEur
+          ? {
+              offers: {
+                "@type": "Offer",
+                priceCurrency: "EUR",
+                price: String(priceEur),
+                url: "https://pure-house-marrakech.hotelrunner.com/bv3/search",
+                availability: "https://schema.org/InStock",
+              },
+            }
+          : {}),
+        containedInPlace: {
+          "@type": "Hotel",
+          "@id": `${baseUrl}/#hotel`,
+          name: "Pure House Marrakech",
+          url: homeUrl,
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: homeName,
+            item: homeUrl,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: roomCrumbName,
+            item: url,
+          },
+        ],
+      },
+    ],
+  };
+}
+
+export function getAdultsOnlyJsonLd(locale = "en") {
+  const baseUrl = "https://purehousemarrakech.com";
+  const config = {
+    en: {
+      url: `${baseUrl}/adults-only/`,
+      homeUrl: `${baseUrl}/`,
+      homeName: "Home",
+      crumbName: "Adults Only",
+      name: "Adults-Only Riad in Marrakech for Couples & Honeymoons | Pure House",
+      description:
+        "Strictly 18+ child-free sanctuary in the Marrakech Medina. Quiet courtyard plunge pool, candlelit rooftop dinners, private hammam & boutique suites designed for couples.",
+    },
+    fr: {
+      url: `${baseUrl}/fr/adults-only/`,
+      homeUrl: `${baseUrl}/fr/`,
+      homeName: "Accueil",
+      crumbName: "Adults Only",
+      name: "Riad RÃ©servÃ© aux Adultes Ã  Marrakech pour Couples | Pure House",
+      description:
+        "Sanctuaire 18+ sans enfants dans la MÃ©dina de Marrakech. Piscine paisible, hammam privÃ©, dÃ®ners aux chandelles sur le rooftop et suites romantiques.",
+    },
+    es: {
+      url: `${baseUrl}/es/solo-adultos/`,
+      homeUrl: `${baseUrl}/es/`,
+      homeName: "Inicio",
+      crumbName: "Solo Adultos",
+      name: "Riad Solo para Adultos en Marrakech para Parejas | Pure House",
+      description:
+        "Santuario exclusivo para adultos (+18) en la Medina de Marrakech. Piscina tranquila en el patio, hammam privado, cenas en la azotea y suites para parejas.",
+    },
+  }[locale];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": `${config.url}#webpage`,
+        url: config.url,
+        name: config.name,
+        description: config.description,
+        inLanguage: locale,
+        isPartOf: { "@id": `${baseUrl}/#website` },
+        about: {
+          "@type": "Hotel",
+          "@id": `${baseUrl}/#hotel`,
+          name: "Pure House Marrakech",
+          url: config.homeUrl,
+        },
+        publisher: {
+          "@type": "Organization",
+          "@id": `${baseUrl}/#organization`,
+          name: "Pure House Marrakech",
+          url: baseUrl,
+        },
+        image: [
+          `${baseUrl}/images/peaceful-rooftop-terrace-pure-house-marrakech.webp`,
+          `${baseUrl}/images/romantic-couple-getaway-medina-marrakech.webp`,
+          `${baseUrl}/images/adults-only-luxury-riad-marrakech-pool.webp`,
+        ],
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${config.url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: config.homeName, item: config.homeUrl },
+          { "@type": "ListItem", position: 2, name: config.crumbName, item: config.url },
+        ],
+      },
+    ],
+  };
+}
+
+export function getBestRiadsJsonLd() {
+  const baseUrl = "https://purehousemarrakech.com";
+  const url = `${baseUrl}/blog/best-riads-in-marrakech/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${url}#article`,
+        headline: "Why a Luxury Riad in the Marrakech Medina Beats Traditional Hotels",
+        description:
+          "Comparing a luxury Medina riad with traditional hotels in Marrakech: walkability, privacy, courtyard calm, personalized hospitality, and how to choose for your stay.",
+        url,
+        mainEntityOfPage: url,
+        inLanguage: "en",
+        datePublished: "2026-06-19",
+        dateModified: "2026-12-07",
+        author: {
+          "@type": "Organization",
+          "@id": `${baseUrl}/#organization`,
+          name: "Pure House Marrakech",
+          url: baseUrl,
+        },
+        publisher: {
+          "@type": "Organization",
+          "@id": `${baseUrl}/#organization`,
+          name: "Pure House Marrakech",
+          url: baseUrl,
+          logo: {
+            "@type": "ImageObject",
+            url: `${baseUrl}/riad/riad-logo-gray.png`,
+          },
+        },
+        image: [
+          `${baseUrl}/images/best-riads-marrakech-medina.webp`,
+          `${baseUrl}/images/best-luxury-riads-marrakech-courtyard.webp`,
+          `${baseUrl}/images/riad-marrakech-medina-peaceful-sanctuary.webp`,
+          `${baseUrl}/images/pure-house-top-luxury-riad-marrakech.webp`,
+        ],
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${baseUrl}/` },
+          { "@type": "ListItem", position: 2, name: "Blog", item: `${baseUrl}/blog/` },
+          { "@type": "ListItem", position: 3, name: "Medina Riad vs. Hotels", item: url },
+        ],
+      },
+    ],
+  };
+}
+
+export function getGalleryJsonLd({
+  locale = "en",
+  url,
+  name,
+  description,
+  images = [],
+  homeName,
+  homeUrl,
+  crumbName,
+}) {
+  const baseUrl = "https://purehousemarrakech.com";
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ImageGallery",
+        "@id": `${url}#gallery`,
+        name,
+        description,
+        url,
+        inLanguage: locale,
+        image: images.map((img) => {
+          const src = typeof img === "string" ? img : img.src;
+          return src.startsWith("http") ? src : `${baseUrl}${src}`;
+        }),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: homeName, item: homeUrl },
+          { "@type": "ListItem", position: 2, name: crumbName, item: url },
+        ],
+      },
+    ],
   };
 }

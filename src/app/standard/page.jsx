@@ -5,25 +5,27 @@ import Intro from "./components/Intro";
 import Ameneties from "./components/Ameneties";
 import RoomBookingCTA from "@/components/RoomBookingCTA";
 import WhyBookDirect from "@/components/WhyBookDirect";
+import { getRoomJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
-  title: "Standard Rooms | Authentic Boutique Riad in Marrakech",
+  title: {
+    absolute: "Standard Patio Rooms in Marrakech Medina (From €230) | Pure House",
+  },
   description:
-    "Experience the soul of Morocco in our Standard Rooms at Pure House. Enjoy a quiet, elegant, and romantic adults-only stay perfectly located in the heart of the Marrakech Medina.",
+    "Intimate adults-only Standard Rooms opening onto our tranquil Medina courtyard. Queen bed, private tadelakt bathroom, AC, daily breakfast included. Book direct for best rate.",
   alternates: {
     canonical: "https://purehousemarrakech.com/standard/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/standard/",
-      "fr-FR": "https://purehousemarrakech.com/fr/standard/",
-      "es-ES": "https://purehousemarrakech.com/es/estandar/",
+      en: "https://purehousemarrakech.com/standard/",
+      fr: "https://purehousemarrakech.com/fr/standard/",
+      es: "https://purehousemarrakech.com/es/estandar/",
       "x-default": "https://purehousemarrakech.com/standard/",
     },
   },
   openGraph: {
-    title:
-      "Standard Rooms | Authentic Boutique Riad in Marrakech | Pure House Medina",
+    title: "Standard Patio Rooms in Marrakech Medina (From €230) | Pure House",
     description:
-      "Experience the soul of Morocco in our Standard Rooms at Pure House. Enjoy a quiet, elegant, and romantic adults-only stay perfectly located in the heart of the Marrakech Medina.",
+      "Intimate adults-only Standard Rooms opening onto our tranquil Medina courtyard. Queen bed, private tadelakt bathroom, AC & daily breakfast included.",
     url: "https://purehousemarrakech.com/standard/",
     siteName: "Pure House Marrakech",
     images: [
@@ -78,35 +80,29 @@ const benefits = [
 ];
 
 const page = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HotelRoom",
-    name: "Authentic Standard Room in Marrakech Riad",
-    description:
-      "Experience the soul of Morocco in our elegant and quiet Standard Rooms. Perfect for an authentic adults-only stay in the Marrakech Medina.",
+  const jsonLd = getRoomJsonLd({
     url: "https://purehousemarrakech.com/standard/",
-    bed: {
-      "@type": "BedDetails",
-      typeOfBed: "Queen",
-      numberOfBeds: "1",
-    },
-    occupancy: {
-      "@type": "QuantitativeValue",
-      value: 2,
-    },
-    image: [
-      "https://purehousemarrakech.com/images/standard-room-authentic-riad-marrakech-medina.webp",
-    ],
-  };
+    name: "Standard Patio Room — Pure House Marrakech",
+    description:
+      "Intimate adults-only Standard Rooms opening onto our tranquil Medina courtyard with private bathroom, air conditioning, and daily breakfast.",
+    bedType: "Queen",
+    numberOfBeds: 1,
+    maxOccupancy: 2,
+    priceEur: 230,
+    image: "/images/standard-room-authentic-riad-marrakech-medina.webp",
+    homeName: "Home",
+    homeUrl: "https://purehousemarrakech.com/",
+    roomCrumbName: "Standard Rooms",
+  });
   return (
     <div className="relative flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd),
+          __html: safeJsonLdReplacer(jsonLd),
         }}
       />
-      <Navbar path="/fr/standard" second_path={"/es/estandar"} change={true} />
+      <Navbar en_path="/standard/" path="/fr/standard/" second_path="/es/estandar/" change={true} />
       <Intro />
       <RoomBookingCTA
         roomName="Standard Room"
@@ -123,7 +119,7 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
-      <Footer path="/fr/standard" second_path={"/es/estandar"} />
+      <Footer en_path="/standard/" path="/fr/standard/" second_path="/es/estandar/" />
     </div>
   );
 };

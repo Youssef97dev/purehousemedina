@@ -3,7 +3,7 @@ import { Marcellus, Jost } from "next/font/google";
 import Navbar from "../components/Navbar";
 import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa";
-import Footer from "@/components/Footer";
+import Footer from "../components/Footer";
 import Map from "../components/Map";
 
 const marcellus = Marcellus({
@@ -68,7 +68,7 @@ const GALLERY = [
 export default function StoryPage() {
   return (
     <>
-      <Navbar path="/booking" second_path={"/es/booking"} />
+      <Navbar path="/booking/" second_path="/es/booking/" fr_path="/fr/booking/" />
       <main
         className={`${marcellus.variable} ${jost.variable} bg-riad_background pb-32 font-[family-name:var(--font-body)] text-[#EFE7D6]`}
       >
@@ -148,9 +148,9 @@ export default function StoryPage() {
         </section>
 
         <Footer
-          en_path={"/booking"}
-          path={"/fr/booking"}
-          second_path={"/es/booking"}
+          path="/booking/"
+          second_path="/es/booking/"
+          fr_path="/fr/booking/"
         />
 
         {/* Sticky booking button */}

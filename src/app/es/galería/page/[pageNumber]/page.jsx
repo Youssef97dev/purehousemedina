@@ -10,6 +10,37 @@ export function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }) {
+  const { pageNumber } = await params;
+  const page = Number(pageNumber);
+  const totalPages = Math.ceil(gallery.length / IMAGES_PER_PAGE);
+  const canonicalUrl = `https://purehousemarrakech.com/es/galería/page/${page}/`;
+
+  return {
+    title: {
+      absolute: `Galería de Fotos (Página ${page} de ${totalPages}) | Pure House Marrakech`,
+    },
+    description: `Explora la página ${page} de la galería de Pure House Marrakech: suites solo para adultos, piscina en el patio, hammam tradicional y terraza en la azotea en la Medina.`,
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        en: `https://purehousemarrakech.com/gallery/page/${page}/`,
+        fr: `https://purehousemarrakech.com/fr/gallery/page/${page}/`,
+        es: canonicalUrl,
+        "x-default": `https://purehousemarrakech.com/gallery/page/${page}/`,
+      },
+    },
+    openGraph: {
+      title: `Galería de Fotos (Página ${page} de ${totalPages}) | Pure House Marrakech`,
+      description: `Explora la página ${page} de la galería de Pure House Marrakech en la Medina.`,
+      url: canonicalUrl,
+      siteName: "Pure House Marrakech",
+      locale: "es_ES",
+      type: "website",
+    },
+  };
+}
+
 export default async function Page({ params }) {
   const { pageNumber } = await params;
 

@@ -66,7 +66,7 @@ const GALLERY = [
 export default function StoryPage() {
   return (
     <>
-      <Navbar path="/fr/booking" second_path={"/es/booking"} />
+      <Navbar en_path="/booking/" path="/fr/booking/" second_path="/es/booking/" />
       <main
         className={`${marcellus.variable} ${jost.variable} bg-riad_background pb-32 font-[family-name:var(--font-body)] text-[#EFE7D6]`}
       >
@@ -155,9 +155,9 @@ export default function StoryPage() {
         </section>
 
         <Footer
-          en_path={"/booking"}
-          path={"/fr/booking"}
-          second_path={"/es/booking"}
+          en_path="/booking/"
+          path="/fr/booking/"
+          second_path="/es/booking/"
         />
 
         {/* Sticky booking button */}

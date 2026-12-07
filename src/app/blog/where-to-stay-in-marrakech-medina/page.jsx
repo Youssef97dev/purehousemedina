@@ -7,7 +7,7 @@ const locale = "en";
 const data = whereToStayMedinaBlogData[locale];
 
 export const metadata = {
-  title: data.metaTitle,
+  title: { absolute: data.metaTitle },
   description: data.metaDescription,
   alternates: {
     canonical: data.canonicalUrl,

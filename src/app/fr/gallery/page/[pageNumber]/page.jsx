@@ -10,6 +10,37 @@ export function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }) {
+  const { pageNumber } = await params;
+  const page = Number(pageNumber);
+  const totalPages = Math.ceil(gallery.length / IMAGES_PER_PAGE);
+  const canonicalUrl = `https://purehousemarrakech.com/fr/gallery/page/${page}/`;
+
+  return {
+    title: {
+      absolute: `Galerie Photos (Page ${page} sur ${totalPages}) | Pure House Marrakech`,
+    },
+    description: `Découvrez la page ${page} de la galerie photos du Pure House Marrakech : suites de luxe pour adultes, bassin du patio, hammam traditionnel et toit-terrasse dans la Médina.`,
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        en: `https://purehousemarrakech.com/gallery/page/${page}/`,
+        fr: canonicalUrl,
+        es: `https://purehousemarrakech.com/es/galería/page/${page}/`,
+        "x-default": `https://purehousemarrakech.com/gallery/page/${page}/`,
+      },
+    },
+    openGraph: {
+      title: `Galerie Photos (Page ${page} sur ${totalPages}) | Pure House Marrakech`,
+      description: `Découvrez la page ${page} de la galerie photos du Pure House Marrakech dans la Médina.`,
+      url: canonicalUrl,
+      siteName: "Pure House Marrakech",
+      locale: "fr_FR",
+      type: "website",
+    },
+  };
+}
+
 export default async function Page({ params }) {
   const { pageNumber } = await params;
 

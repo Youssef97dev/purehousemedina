@@ -5,15 +5,17 @@ import Intro from "./components/Intro";
 import Shooting from "./components/Shooting";
 
 export const metadata = {
-  title: "Lieu de Shooting Photo à Marrakech | Riad de Luxe Studio",
+  title: {
+    absolute: "Lieu de Shooting Photo en Riad à Marrakech Médina | Pure House",
+  },
   description:
-    "Réservez le lieu de shooting photo idéal à Marrakech. Notre riad de luxe dans la Médina offre une lumière naturelle, des zelliges traditionnels, une piscine et un rooftop pour la photographie de mode et de mariage.",
+    "Réservez notre riad de luxe dans la Médina de Marrakech pour vos shootings mode, éditoriaux et mariages : lumière naturelle, zelliges, piscine et toit-terrasse.",
   alternates: {
     canonical: "https://purehousemarrakech.com/fr/photoshooting/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/photoshooting/",
-      "fr-FR": "https://purehousemarrakech.com/fr/photoshooting/",
-      "es-ES": "https://purehousemarrakech.com/es/sesiones-fotograficas/",
+      en: "https://purehousemarrakech.com/photoshooting/",
+      fr: "https://purehousemarrakech.com/fr/photoshooting/",
+      es: "https://purehousemarrakech.com/es/sesiones-fotograficas/",
       "x-default": "https://purehousemarrakech.com/photoshooting/",
     },
   },
@@ -51,13 +53,18 @@ const page = () => {
   return (
     <div className="relative flex flex-col">
       <Navbar
-        path="/photoshooting"
-        second_path={"/es/sesiones-fotograficas"}
+        path="/photoshooting/"
+        second_path="/es/sesiones-fotograficas/"
+        fr_path="/fr/photoshooting/"
         change={true}
       />
       <Intro />
       <Shooting />
-      <Footer path="/photoshooting" second_path={"/es/sesiones-fotograficas"} />
+      <Footer
+        path="/photoshooting/"
+        second_path="/es/sesiones-fotograficas/"
+        fr_path="/fr/photoshooting/"
+      />
     </div>
   );
 };

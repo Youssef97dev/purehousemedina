@@ -47,7 +47,7 @@ export default function LocationGuide({ locale = "en" }) {
               </address>
               <div className="mt-5">
                 <Link
-                  href="https://maps.app.goo.gl/8tuwf921xh2fhjGe8"
+                  href="https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[11px] uppercase tracking-[0.2em] text-riad_primary underline underline-offset-4 hover:text-riad_secondary transition-colors"
@@ -98,8 +98,11 @@ export default function LocationGuide({ locale = "en" }) {
               </div>
             </div>
             <p className="text-[11px] text-riad_secondary/80 font-light mt-6 pt-4 border-t border-riad_secondary/20">
-              * Exact times are approximate walking times through the Medina
-              alleys.
+              {locale === "fr"
+                ? "* Les durées indiquées sont des temps de marche approximatifs à travers les ruelles de la Médina."
+                : locale === "es"
+                ? "* Los tiempos indicados son estimaciones aproximadas a pie por las calles de la Medina."
+                : "* Exact times are approximate walking times through the Medina alleys."}
             </p>
           </div>
         </div>

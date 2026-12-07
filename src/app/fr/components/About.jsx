@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const About = () => {
   return (
-    <section className="w-full h-full px-6 py-12" aria-labelledby="about-fr-heading">
+    <section id="about" className="w-full h-full px-6 py-12" aria-labelledby="about-fr-heading">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-8 items-center">
         {/* Right column in DOM / Left column on desktop / Top on mobile */}
         <div className="w-full h-full flex flex-col justify-between gap-16 order-1 lg:order-2">
@@ -27,26 +27,40 @@ const About = () => {
               <p>
                 Découvrez nos havres de paix entre{" "}
                 <Link
-                  href="/fr/standard"
+                  href="/fr/standard/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Chambres Standard
                 </Link>
                 ,{" "}
                 <Link
-                  href="/fr/deluxe"
+                  href="/fr/deluxe/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Chambres Deluxe
                 </Link>
                 {" "}et{" "}
                 <Link
-                  href="/fr/suites"
+                  href="/fr/suites/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Suites
                 </Link>
-                {" "}raffinées. Prélassez-vous au bord du bassin dans le patio ombragé ou admirez
+                {" "}raffinées, notre{" "}
+                <Link
+                  href="/fr/adults-only/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  expérience adults-only
+                </Link>{" "}
+                ainsi que nos{" "}
+                <Link
+                  href="/fr/blog/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  guides de la Médina de Marrakech
+                </Link>
+                . Prélassez-vous au bord du bassin dans le patio ombragé ou admirez
                 le coucher de soleil depuis notre toit-terrasse romantique.{" "}
                 <Link
                   href="https://pure-house-marrakech.hotelrunner.com/bv3/search"

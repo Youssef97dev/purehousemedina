@@ -13,7 +13,17 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import Navbar from "@/components/Navbar";
+import NavbarFR from "@/app/fr/components/Navbar";
+import NavbarES from "@/app/es/components/Navbar";
 import Footer from "@/components/Footer";
+import FooterFR from "@/app/fr/components/Footer";
+import FooterES from "@/app/es/components/Footer";
+
+const ROOM_LINKS_BY_LOCALE = {
+  en: { label: "Accommodations:", suites: "/suites/", deluxe: "/deluxe/", standard: "/standard/" },
+  fr: { label: "Hébergements :", suites: "/fr/suites/", deluxe: "/fr/deluxe/", standard: "/fr/standard/" },
+  es: { label: "Habitaciones:", suites: "/es/suites/", deluxe: "/es/deluxe/", standard: "/es/estandar/" },
+};
 
 // Real Google Review Stars Component
 const ReviewStars = () => (
@@ -31,11 +41,18 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
   const enPath = data.alternateUrls.en;
   const frPath = data.alternateUrls.fr;
   const esPath = data.alternateUrls.es;
+  const roomLinks = ROOM_LINKS_BY_LOCALE[locale] || ROOM_LINKS_BY_LOCALE.en;
 
   return (
     <div className="relative min-h-screen bg-riad_background text-riad_primary selection:bg-riad_secondary selection:text-white">
       {/* Top Navbar with reciprocal localized routes */}
-      <Navbar en_path={enPath} path={frPath} second_path={esPath} />
+      {locale === "fr" ? (
+        <NavbarFR path={enPath} second_path={esPath} fr_path={frPath} />
+      ) : locale === "es" ? (
+        <NavbarES path={enPath} second_path={frPath} es_path={esPath} />
+      ) : (
+        <Navbar en_path={enPath} path={frPath} second_path={esPath} />
+      )}
 
       {/* 1. HERO SECTION */}
       <header className="relative w-full pt-24 lg:pt-32 pb-16 lg:pb-24 px-6 md:px-12 bg-gradient-to-b from-[#2a2725] to-[#1f1d1b] text-white overflow-hidden">
@@ -550,22 +567,22 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
               {/* Internal Links to Room Types */}
               <div className="pt-6 border-t border-white/10 flex flex-wrap items-center gap-6 text-xs text-[#d6cfc7]">
                 <span className="uppercase tracking-widest text-[11px] opacity-60">
-                  Accommodations:
+                  {roomLinks.label}
                 </span>
                 <Link
-                  href="/suites"
+                  href={roomLinks.suites}
                   className="hover:text-white underline underline-offset-4 transition-colors"
                 >
                   {data.finalCta.suitesLink}
                 </Link>
                 <Link
-                  href="/deluxe"
+                  href={roomLinks.deluxe}
                   className="hover:text-white underline underline-offset-4 transition-colors"
                 >
                   {data.finalCta.deluxeLink}
                 </Link>
                 <Link
-                  href="/standard"
+                  href={roomLinks.standard}
                   className="hover:text-white underline underline-offset-4 transition-colors"
                 >
                   {data.finalCta.standardLink}
@@ -603,7 +620,13 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
       </aside>
 
       {/* Footer */}
-      <Footer en_path={enPath} path={frPath} second_path={esPath} />
+      {locale === "fr" ? (
+        <FooterFR path={enPath} second_path={esPath} fr_path={frPath} />
+      ) : locale === "es" ? (
+        <FooterES path={enPath} second_path={frPath} es_path={esPath} />
+      ) : (
+        <Footer en_path={enPath} path={frPath} second_path={esPath} />
+      )}
     </div>
   );
 }

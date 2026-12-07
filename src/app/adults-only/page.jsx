@@ -2,22 +2,24 @@ import React from "react";
 import Loader from "./components/Loader";
 
 export const metadata = {
-  title: "Best Adults-Only Luxury Riad in Marrakech Medina",
+  title: {
+    absolute: "Adults-Only Riad in Marrakech for Couples & Honeymoons | Pure House",
+  },
   description:
-    "Escape to Pure House Marrakech, an exclusive adults-only luxury riad in the Medina. Book your romantic couples retreat featuring peaceful pools and boutique suites.",
+    "Strictly 18+ child-free sanctuary in the Marrakech Medina. Quiet courtyard plunge pool, candlelit rooftop dinners, private hammam & boutique suites designed for couples.",
   alternates: {
     canonical: "https://purehousemarrakech.com/adults-only/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/adults-only/",
-      "fr-FR": "https://purehousemarrakech.com/fr/adults-only/",
-      "es-ES": "https://purehousemarrakech.com/es/solo-adultos/",
+      en: "https://purehousemarrakech.com/adults-only/",
+      fr: "https://purehousemarrakech.com/fr/adults-only/",
+      es: "https://purehousemarrakech.com/es/solo-adultos/",
       "x-default": "https://purehousemarrakech.com/adults-only/",
     },
   },
   openGraph: {
-    title: "Best Adults-Only Luxury Riad in Marrakech Medina | Pure House",
+    title: "Adults-Only Riad in Marrakech for Couples & Honeymoons | Pure House",
     description:
-      "Escape to Pure House Marrakech, an exclusive adults-only luxury riad in the Medina. Book your romantic couples retreat featuring peaceful pools and boutique suites.",
+      "Strictly 18+ child-free sanctuary in the Marrakech Medina. Quiet courtyard plunge pool, candlelit rooftop dinners, private hammam & boutique suites designed for couples.",
     url: "https://purehousemarrakech.com/adults-only/",
     siteName: "Pure House Marrakech",
     images: [

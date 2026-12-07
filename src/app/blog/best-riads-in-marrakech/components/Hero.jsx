@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
 
 const Hero = () => {
@@ -7,22 +6,20 @@ const Hero = () => {
     <section className="relative h-[80vh] w-full flex items-center justify-center">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 w-full h-full">
-        <Image
-          src="/images/best-riads-marrakech-medina.webp"
-          alt="A wide-angle look inside a tranquil luxury riad Marrakech, offering a private oasis away from the busy Medina streets."
-          title="Welcome to Pure House: A Premier Marrakech Riad"
-          width={1500}
-          height={1500}
-          className={`w-full h-full object-cover hidden lg:block object-bottom`}
-        />
-        <Image
-          src="/images/best-luxury-riads-marrakech-courtyard.webp"
-          alt="A tranquil interior courtyard featuring a central plunge pool and traditional architecture inside one of the best riads in Marrakech."
-          title="Discover the Best Luxury Riads in Marrakech"
-          width={1500}
-          height={1500}
-          className={`w-full h-full object-cover block lg:hidden`}
-        />
+        <picture>
+          <source
+            media="(min-width: 1024px)"
+            srcSet="/images/best-riads-marrakech-medina.webp"
+          />
+          <img
+            src="/images/best-luxury-riads-marrakech-courtyard.webp"
+            alt="Tranquil luxury riad courtyard in the Marrakech Medina at Pure House."
+            title="Luxury Medina Riad vs. Traditional Hotels in Marrakech"
+            fetchPriority="high"
+            decoding="async"
+            className="w-full h-full object-cover object-bottom"
+          />
+        </picture>
         {/* Subtle dark overlay for text readability */}
         <div className="absolute inset-0 bg-stone-900/30"></div>
       </div>

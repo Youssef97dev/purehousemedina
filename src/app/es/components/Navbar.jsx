@@ -7,7 +7,7 @@ import { RiArrowDownSLine } from "react-icons/ri";
 import { MdLanguage } from "react-icons/md";
 import Menu from "./Menu";
 
-const Navbar = ({ path, second_path, change = false }) => {
+const Navbar = ({ path, second_path, es_path = "/es/", change = false }) => {
   const [scrolled, setScrolled] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const [isClient, setIsClient] = useState(false);
@@ -39,23 +39,27 @@ const Navbar = ({ path, second_path, change = false }) => {
       }`}
     >
       <div className="w-full flex justify-center items-center mx-auto px-5 lg:px-10 ">
-        <div
-          className={`pt-1 lg:pt-0 cursor-pointer w-[25%] lg:w-[20%] text-[18px] lg:text-[30px] ${
-            scrolled || change ? "text-riad_primary" : "text-white"
-          }`}
-          onClick={() => setIsOpen(true)}
-        >
-          {/*<IoIosMenu />*/}
-          <div
-            className={`border-b-2 border-t-2 h-3 w-9 ${
-              scrolled || change
-                ? "border-riad_primary"
-                : "border-riad_background"
+        <div className="pt-1 lg:pt-0 w-[25%] lg:w-[20%] text-[18px] lg:text-[30px]">
+          <button
+            type="button"
+            aria-label="Abrir menú de navegación"
+            aria-expanded={isOpen}
+            className={`cursor-pointer ${
+              scrolled || change ? "text-riad_primary" : "text-white"
             }`}
-          ></div>
+            onClick={() => setIsOpen(true)}
+          >
+            <div
+              className={`border-b-2 border-t-2 h-3 w-9 ${
+                scrolled || change
+                  ? "border-riad_primary"
+                  : "border-riad_background"
+              }`}
+            ></div>
+          </button>
         </div>
         <div className="w-[50%] lg:w-[60%] flex justify-center items-center pb-2">
-          <Link href="/es">
+          <Link href="/es/">
             <Image
               src={
                 scrolled || change
@@ -115,16 +119,17 @@ const Navbar = ({ path, second_path, change = false }) => {
                 </Link>
               </li>
               <li className="px-2 py-2 rounded-lg cursor-pointer hover:bg-riad_secondary transition-all duration-200 ease-in-out font-light text-riad_primary">
-                <Link rel="alternate" hrefLang="es" lang="es" href="/es/">
+                <Link rel="alternate" hrefLang="es" lang="es" href={es_path || "/es/"}>
                   {"ES"}
                 </Link>
               </li>
             </ul>
           </div>
         </div>
-          {/* Full-screen mobile menu */}
+          {/* Full-screen navigation menu (unmount={false} ensures crawlable links in initial HTML) */}
           <Transition
             show={isOpen}
+            unmount={false}
             enter="transition ease-out duration-700"
             enterFrom="transform -translate-y-full opacity-0"
             enterTo="transform -translate-y-0 opacity-100"
@@ -132,11 +137,17 @@ const Navbar = ({ path, second_path, change = false }) => {
             leaveFrom="transform -translate-y-0 opacity-100"
             leaveTo="transform -translate-y-full opacity-0"
           >
-            <div className="fixed top-0 left-0 z-10 w-full h-fit lg:h-fit bg-riad_background flex flex-col items-left justify-center gap-4 px-5 mx-auto lg:px-10 py-1">
+            <div
+              aria-hidden={!isOpen}
+              className={`fixed top-0 left-0 z-10 w-full h-fit lg:h-fit bg-riad_background flex flex-col items-left justify-center gap-4 px-5 mx-auto lg:px-10 py-1 ${
+                isOpen ? "" : "hidden"
+              }`}
+            >
               <Menu
                 setIsOpen={setIsOpen}
                 path={path}
                 second_path={second_path}
+                es_path={es_path}
               />
               <div className=" px-6 py-5">
                 <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
@@ -149,7 +160,7 @@ const Navbar = ({ path, second_path, change = false }) => {
                     <ul className="space-y-2 text-[12px] text-riad_secondary">
                       <li>
                         <Link
-                          href="/es/estandar"
+                          href="/es/estandar/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Habitaciones Estándar
@@ -157,7 +168,7 @@ const Navbar = ({ path, second_path, change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/deluxe"
+                          href="/es/deluxe/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Habitaciones Deluxe
@@ -165,7 +176,7 @@ const Navbar = ({ path, second_path, change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/suites"
+                          href="/es/suites/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Suites
@@ -173,7 +184,7 @@ const Navbar = ({ path, second_path, change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/sesiones-fotograficas"
+                          href="/es/sesiones-fotograficas/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Sesión fotográfica
@@ -181,7 +192,7 @@ const Navbar = ({ path, second_path, change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/solo-adultos"
+                          href="/es/solo-adultos/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Solo para adultos
@@ -189,10 +200,18 @@ const Navbar = ({ path, second_path, change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/galeria"
+                          href="/es/galería/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
-                          Gleria
+                          Galería
+                        </Link>
+                      </li>
+                      <li>
+                        <Link
+                          href="/es/blog/"
+                          className="hover:text-riad_primary transition-all duration-200 ease-in-out"
+                        >
+                          Diario y Guías
                         </Link>
                       </li>
                     </ul>

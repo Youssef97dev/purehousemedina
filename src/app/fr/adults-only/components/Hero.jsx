@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import Link from "next/link";
 
 const Hero = () => {
@@ -7,22 +6,20 @@ const Hero = () => {
     <section className="relative h-[80vh] w-full flex items-center justify-center">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 w-full h-full">
-        <Image
-          src="/images/romantic-couple-getaway-medina-marrakech.webp"
-          alt="Suite boutique de luxe romantique au cœur de la médina de Marrakech, parfaitement conçue pour une escapade tranquille en couple au Pure House."
-          title="Suite Romantique pour Escapade en Couple dans la Médina"
-          width={1500}
-          height={1500}
-          className={`w-full h-full object-cover hidden lg:block object-bottom`}
-        />
-        <Image
-          src="/images/adults-only-luxury-riad-marrakech-pool.webp"
-          alt="Piscine sereine dans la cour et architecture marocaine traditionnelle au Pure House, un riad de luxe exclusif réservé aux adultes à Marrakech."
-          title="Piscine de Riad de Luxe pour Adultes à Marrakech"
-          width={1500}
-          height={1500}
-          className={`w-full h-full object-cover block lg:hidden`}
-        />
+        <picture>
+          <source
+            media="(min-width: 1024px)"
+            srcSet="/images/romantic-couple-getaway-medina-marrakech.webp"
+          />
+          <img
+            src="/images/adults-only-luxury-riad-marrakech-pool.webp"
+            alt="Riad de luxe réservé aux adultes Pure House Marrakech dans la Médina."
+            title="Riad de Luxe Adults-Only à Marrakech — Pure House"
+            fetchPriority="high"
+            decoding="async"
+            className="w-full h-full object-cover object-bottom"
+          />
+        </picture>
         {/* Subtle dark overlay for text readability */}
         <div className="absolute inset-0 bg-stone-900/30"></div>
       </div>

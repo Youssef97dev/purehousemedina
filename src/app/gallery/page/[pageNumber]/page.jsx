@@ -10,6 +10,37 @@ export function generateStaticParams() {
   }));
 }
 
+export async function generateMetadata({ params }) {
+  const { pageNumber } = await params;
+  const page = Number(pageNumber);
+  const totalPages = Math.ceil(gallery.length / IMAGES_PER_PAGE);
+  const canonicalUrl = `https://purehousemarrakech.com/gallery/page/${page}/`;
+
+  return {
+    title: {
+      absolute: `Photo Gallery (Page ${page} of ${totalPages}) | Pure House Marrakech`,
+    },
+    description: `Browse page ${page} of the Pure House Marrakech photo gallery: adults-only luxury riad suites, courtyard pool, tadelakt details, hammam, and rooftop terrace in the Medina.`,
+    alternates: {
+      canonical: canonicalUrl,
+      languages: {
+        en: canonicalUrl,
+        fr: `https://purehousemarrakech.com/fr/gallery/page/${page}/`,
+        es: `https://purehousemarrakech.com/es/galería/page/${page}/`,
+        "x-default": canonicalUrl,
+      },
+    },
+    openGraph: {
+      title: `Photo Gallery (Page ${page} of ${totalPages}) | Pure House Marrakech`,
+      description: `Browse page ${page} of the Pure House Marrakech photo gallery in the Medina.`,
+      url: canonicalUrl,
+      siteName: "Pure House Marrakech",
+      locale: "en_US",
+      type: "website",
+    },
+  };
+}
+
 export default async function Page({ params }) {
   const { pageNumber } = await params;
 

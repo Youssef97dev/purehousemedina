@@ -39,20 +39,24 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
       }`}
     >
       <div className="w-full flex justify-center items-center mx-auto px-5 lg:px-10 ">
-        <div
-          className={`pt-1 lg:pt-0 cursor-pointer w-[25%] lg:w-[20%] text-[18px] lg:text-[30px] ${
-            scrolled || change ? "text-riad_primary" : "text-white"
-          }`}
-          onClick={() => setIsOpen(true)}
-        >
-          {/*<IoIosMenu />*/}
-          <div
-            className={`border-b-2 border-t-2 h-3 w-9 ${
-              scrolled || change
-                ? "border-riad_primary"
-                : "border-riad_background"
+        <div className="pt-1 lg:pt-0 w-[25%] lg:w-[20%] text-[18px] lg:text-[30px]">
+          <button
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded={isOpen}
+            className={`cursor-pointer ${
+              scrolled || change ? "text-riad_primary" : "text-white"
             }`}
-          ></div>
+            onClick={() => setIsOpen(true)}
+          >
+            <div
+              className={`border-b-2 border-t-2 h-3 w-9 ${
+                scrolled || change
+                  ? "border-riad_primary"
+                  : "border-riad_background"
+              }`}
+            ></div>
+          </button>
         </div>
         <div className="w-[50%] lg:w-[60%] flex justify-center items-center pb-2">
           <Link href="/">
@@ -122,9 +126,10 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
             </ul>
           </div>
         </div>
-          {/* Full-screen mobile menu */}
+          {/* Full-screen navigation menu (unmount={false} ensures crawlable links in initial HTML) */}
           <Transition
             show={isOpen}
+            unmount={false}
             enter="transition ease-out duration-700"
             enterFrom="transform -translate-y-full opacity-0"
             enterTo="transform -translate-y-0 opacity-100"
@@ -132,7 +137,12 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
             leaveFrom="transform -translate-y-0 opacity-100"
             leaveTo="transform -translate-y-full opacity-0"
           >
-            <div className="fixed top-0 left-0 z-10 w-full h-fit lg:h-fit bg-riad_background flex flex-col items-left justify-center gap-4 px-5 mx-auto lg:px-10 py-1">
+            <div
+              aria-hidden={!isOpen}
+              className={`fixed top-0 left-0 z-10 w-full h-fit lg:h-fit bg-riad_background flex flex-col items-left justify-center gap-4 px-5 mx-auto lg:px-10 py-1 ${
+                isOpen ? "" : "hidden"
+              }`}
+            >
               <Menu
                 setIsOpen={setIsOpen}
                 path={path}
@@ -150,7 +160,7 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                     <ul className="space-y-2 text-[12px] text-riad_secondary">
                       <li>
                         <Link
-                          href="/standard"
+                          href="/standard/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Standard Rooms
@@ -158,7 +168,7 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                       </li>
                       <li>
                         <Link
-                          href="/deluxe"
+                          href="/deluxe/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Deluxe Rooms
@@ -166,7 +176,7 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                       </li>
                       <li>
                         <Link
-                          href="/suites"
+                          href="/suites/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Suites
@@ -174,7 +184,7 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                       </li>
                       <li>
                         <Link
-                          href="/photoshooting"
+                          href="/photoshooting/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Photoshooting
@@ -182,7 +192,7 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                       </li>
                       <li>
                         <Link
-                          href="/adults-only"
+                          href="/adults-only/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Adults Only
@@ -190,10 +200,18 @@ const Navbar = ({ path, second_path, change = false, en_path = "/" }) => {
                       </li>
                       <li>
                         <Link
-                          href="/gallery"
+                          href="/gallery/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Gallery
+                        </Link>
+                      </li>
+                      <li>
+                        <Link
+                          href="/blog/"
+                          className="hover:text-riad_primary transition-all duration-200 ease-in-out"
+                        >
+                          Journal &amp; Travel Guides
                         </Link>
                       </li>
                     </ul>

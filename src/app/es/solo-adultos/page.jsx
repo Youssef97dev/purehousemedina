@@ -2,29 +2,18 @@ import React from "react";
 import Loader from "./components/Loader";
 
 export const metadata = {
-  title: "Riad Solo para Adultos en Marrakech Medina",
+  title: {
+    absolute: "Riad Solo para Adultos en Marrakech para Parejas | Pure House",
+  },
   description:
-    "Descubre Pure House Marrakech, un riad boutique de lujo solo para adultos en la Medina. Un refugio exclusivo para parejas, lunas de miel y escapadas románticas en un ambiente de calma y privacidad.",
-  keywords: [
-    "riad solo para adultos Marrakech",
-    "hotel solo para adultos Marrakech",
-    "riad adults only Marrakech",
-    "hotel adults only Marrakech",
-    "riad de lujo solo para adultos",
-    "riad romántico Marrakech",
-    "riad para parejas Marrakech",
-    "hotel boutique para adultos Marrakech",
-    "riad en la Medina de Marrakech",
-    "luna de miel Marrakech",
-    "escapada romántica Marrakech",
-    "Pure House Marrakech",
-  ],
+    "Descubre Pure House Marrakech, un riad boutique de lujo solo para adultos (+18) en la Medina. Piscina en el patio, hammam privado y azotea para escapadas románticas.",
   alternates: {
     canonical: "https://purehousemarrakech.com/es/solo-adultos/",
     languages: {
       en: "https://purehousemarrakech.com/adults-only/",
       fr: "https://purehousemarrakech.com/fr/adults-only/",
       es: "https://purehousemarrakech.com/es/solo-adultos/",
+      "x-default": "https://purehousemarrakech.com/adults-only/",
     },
   },
   openGraph: {

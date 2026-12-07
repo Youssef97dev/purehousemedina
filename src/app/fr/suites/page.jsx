@@ -5,25 +5,27 @@ import Intro from "./components/Intro";
 import Ameneties from "./components/Ameneties";
 import RoomBookingCTA from "@/components/RoomBookingCTA";
 import WhyBookDirect from "@/components/WhyBookDirect";
+import { getRoomJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
-  title: "Suite avec lit Royal King | Riad de Luxe à Marrakech",
+  title: {
+    absolute: "Suites King de Luxe pour Couples à Marrakech (dès 330 €) | Pure House",
+  },
   description:
-    "Vivez le luxe absolu dans nos Suites King au Pure House Marrakech. Des espaces généreux, des équipements haut de gamme et une décoration romantique, parfaits pour votre lune de miel dans la Médina.",
+    "Vivez le luxe absolu dans nos Suites King au Pure House Marrakech, riad adults-only en Médina. Salon spacieux, lit king-size, équipements haut de gamme pour couples.",
   alternates: {
     canonical: "https://purehousemarrakech.com/fr/suites/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/suites/",
-      "fr-FR": "https://purehousemarrakech.com/fr/suites/",
-      "es-ES": "https://purehousemarrakech.com/es/suites/",
+      en: "https://purehousemarrakech.com/suites/",
+      fr: "https://purehousemarrakech.com/fr/suites/",
+      es: "https://purehousemarrakech.com/es/suites/",
       "x-default": "https://purehousemarrakech.com/suites/",
     },
   },
   openGraph: {
-    title:
-      "Suite avec lit Royal King | Riad de Luxe pour Lune de Miel à Marrakech | Pure House Medina",
+    title: "Suites King de Luxe pour Couples à Marrakech (dès 330 €) | Pure House",
     description:
-      "Vivez le luxe absolu dans nos Suites King au Pure House Marrakech. Des espaces généreux, des équipements haut de gamme et une décoration romantique, parfaits pour votre lune de miel dans la Médina.",
+      "Vivez le luxe absolu dans nos Suites King au Pure House Marrakech. Grands espaces, équipements haut de gamme et ambiance romantique dans la Médina.",
     url: "https://purehousemarrakech.com/fr/suites/",
     siteName: "Pure House Marrakech",
     images: [
@@ -83,47 +85,35 @@ const benefits = [
 ];
 
 const page = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HotelRoom",
-    name: "Suite King de Luxe Absolu pour Lune de Miel",
-    description:
-      "Nos Suites King offrent le luxe le plus raffiné de Marrakech. Profitez de grands espaces, d'équipements haut de gamme et d'une atmosphère profondément romantique parfaite pour votre lune de miel.",
+  const jsonLd = getRoomJsonLd({
     url: "https://purehousemarrakech.com/fr/suites/",
-    bed: {
-      "@type": "BedDetails",
-      typeOfBed: "King",
-      numberOfBeds: "1",
-    },
-    occupancy: {
-      "@type": "QuantitativeValue",
-      value: 2,
-    },
-    amenityFeature: [
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Produits de bain de luxe",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Coin salon spacieux",
-        value: true,
-      },
+    name: "Suite King de Luxe — Pure House Marrakech",
+    description:
+      "Suites King spacieuses pour couples et lunes de miel dans la Médina de Marrakech, avec coin salon privé, Smart TV et finitions artisanales.",
+    bedType: "King",
+    numberOfBeds: 1,
+    maxOccupancy: 2,
+    priceEur: 330,
+    image: "/images/king-suite-honeymoon-riad-marrakech-pure-house.webp",
+    amenities: [
+      "Produits de bain de luxe",
+      "Coin salon spacieux",
+      "Smart TV avec streaming",
+      "Wi-Fi gratuit",
     ],
-    image: [
-      "https://purehousemarrakech.com/images/king-suite-honeymoon-riad-marrakech-pure-house.webp",
-    ],
-  };
+    homeName: "Accueil",
+    homeUrl: "https://purehousemarrakech.com/fr/",
+    roomCrumbName: "Suites",
+  });
   return (
     <div className="relative flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd),
+          __html: safeJsonLdReplacer(jsonLd),
         }}
       />
-      <Navbar path="/suites" second_path={"/es/suites"} change={true} />
+      <Navbar path="/suites/" second_path="/es/suites/" fr_path="/fr/suites/" change={true} />
       <Intro />
       <RoomBookingCTA
         roomName="Suite"
@@ -139,7 +129,7 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
-      <Footer path="/suites" second_path={"/es/suites"} />
+      <Footer path="/suites/" second_path="/es/suites/" fr_path="/fr/suites/" />
     </div>
   );
 };

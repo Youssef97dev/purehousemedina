@@ -18,9 +18,9 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "New Year's Eve Marrakech 2026/2027",
+    metaTitle: "New Year's Eve in Marrakech 2026/2027: Couples Riad Guide | Pure House",
     metaDescription:
-      "Celebrate New Year's Eve in Marrakech 2026/2027. Escape to Pure House, an adults-only Medina riad with courtyard pool, private hammam & candlelit rooftop dining.",
+      "Plan a serene New Year's Eve in Marrakech for couples: December weather, Medina atmosphere, rooftop dining, private hammam & adults-only riad booking tips.",
     targetKeywords: [
       "new year's eve Marrakech",
       "Marrakech new year for couples",
@@ -34,7 +34,7 @@ export const newYearBlogData = {
       { name: "Home", url: "https://purehousemarrakech.com/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
+        url: "https://purehousemarrakech.com/blog/",
       },
       {
         name: "New Year in Marrakech 2026/2027",
@@ -313,7 +313,7 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "Nouvel An à Marrakech 2026/2027",
+    metaTitle: "Nouvel An à Marrakech 2026/2027 : Guide Riad Romantique | Pure House",
     metaDescription:
       "Vivez le Nouvel An à Marrakech 2026/2027 en amoureux. Pure House, riad de luxe adults-only en Médina : piscine de patio, hammam traditionnel et toit-terrasse.",
     targetKeywords: [
@@ -329,7 +329,7 @@ export const newYearBlogData = {
       { name: "Accueil", url: "https://purehousemarrakech.com/fr/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/fr/blog/nouvel-an-a-marrakech/",
+        url: "https://purehousemarrakech.com/fr/blog/",
       },
       {
         name: "Nouvel An à Marrakech 2026/2027",
@@ -614,7 +614,7 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "Fin de Año en Marrakech 2026/2027",
+    metaTitle: "Fin de Año en Marrakech 2026/2027: Guía de Riad Romántico | Pure House",
     metaDescription:
       "Celebra fin de año en Marrakech 2026/2027 en pareja. Pure House, riad de lujo solo adultos en la Medina con piscina, spa hammam y cenas a la luz de las velas.",
     targetKeywords: [
@@ -630,7 +630,7 @@ export const newYearBlogData = {
       { name: "Inicio", url: "https://purehousemarrakech.com/es/" },
       {
         name: "Blog",
-        url: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
+        url: "https://purehousemarrakech.com/es/blog/",
       },
       {
         name: "Fin de año en Marrakech 2026/2027",

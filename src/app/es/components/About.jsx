@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const About = () => {
   return (
-    <section className="w-full h-full px-6 py-12" aria-labelledby="about-es-heading">
+    <section id="about" className="w-full h-full px-6 py-12" aria-labelledby="about-es-heading">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-8 items-center">
         {/* Right column in DOM / Left column on desktop / Top on mobile */}
         <div className="w-full h-full flex flex-col justify-between gap-16 order-1 lg:order-2">
@@ -26,24 +26,38 @@ const About = () => {
               <p>
                 Descubre nuestras acogedoras{" "}
                 <Link
-                  href="/es/estandar"
+                  href="/es/estandar/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Habitaciones Estándar
                 </Link>
                 , elegantes{" "}
                 <Link
-                  href="/es/deluxe"
+                  href="/es/deluxe/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Habitaciones Deluxe
                 </Link>
                 {" "}y espaciosas{" "}
                 <Link
-                  href="/es/suites"
+                  href="/es/suites/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Suites
+                </Link>
+                , nuestra{" "}
+                <Link
+                  href="/es/solo-adultos/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  experiencia solo para adultos
+                </Link>{" "}
+                y nuestras{" "}
+                <Link
+                  href="/es/blog/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  guías de la Medina de Marrakech
                 </Link>
                 . Relájate junto a la piscina del patio central o contempla los atardeceres de Marrakech
                 desde nuestra terraza en la azotea.{" "}

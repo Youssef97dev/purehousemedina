@@ -5,30 +5,21 @@ import Intro from "./components/Intro";
 import Ameneties from "./components/Ameneties";
 import RoomBookingCTA from "@/components/RoomBookingCTA";
 import WhyBookDirect from "@/components/WhyBookDirect";
+import { getRoomJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
-  title: "Suites de Lujo en Marrakech | Riad Boutique",
+  title: {
+    absolute: "Suites de Lujo para Parejas en Marrakech (Desde 330 €) | Pure House",
+  },
   description:
-    "Descubre las Suites de Lujo de Pure House Marrakech, un riad boutique solo para adultos en la Medina. Espacios amplios para dos, confort refinado, diseño marroquí y privacidad.",
-  keywords: [
-    "suites de lujo Marrakech",
-    "suite de lujo en Marrakech",
-    "suite romántica Marrakech",
-    "riad de lujo Marrakech",
-    "riad boutique Marrakech",
-    "riad solo para adultos Marrakech",
-    "suite para parejas Marrakech",
-    "hotel boutique de lujo Marrakech",
-    "riad en la Medina de Marrakech",
-    "suite luna de miel Marrakech",
-    "Pure House Marrakech",
-  ],
+    "Descubre las Suites de Lujo de Pure House Marrakech, riad boutique solo para adultos en la Medina. Espacios amplios para dos, cama king-size y máxima privacidad.",
   alternates: {
     canonical: "https://purehousemarrakech.com/es/suites/",
     languages: {
       en: "https://purehousemarrakech.com/suites/",
       fr: "https://purehousemarrakech.com/fr/suites/",
       es: "https://purehousemarrakech.com/es/suites/",
+      "x-default": "https://purehousemarrakech.com/suites/",
     },
   },
   openGraph: {
@@ -91,94 +82,40 @@ const benefits = [
 ];
 
 const page = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HotelRoom",
-    "@id": "https://purehousemarrakech.com/es/suites#hotelroom",
-
-    name: "Suite de Lujo en Marrakech - Pure House",
-
-    description:
-      "Suite de lujo espaciosa y elegante para dos personas en Pure House Marrakech, un riad boutique solo para adultos en la Medina. Combina la artesanía marroquí tradicional con un diseño contemporáneo, ropa de cama de alta calidad, baño privado y confort moderno.",
-
+  const jsonLd = getRoomJsonLd({
     url: "https://purehousemarrakech.com/es/suites/",
-
-    inLanguage: "es",
-
-    occupancy: {
-      "@type": "QuantitativeValue",
-      maxValue: 2,
-    },
-
-    bed: {
-      "@type": "BedDetails",
-      typeOfBed: "King Size",
-    },
-
-    amenityFeature: [
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Baño privado con ducha",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Wi-Fi",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Aire acondicionado con control individual",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Secador de pelo",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Caja fuerte en la habitación",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Smart TV con servicios de streaming",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Smartphone local gratuito",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "Ropa de cama de alta calidad",
-        value: true,
-      },
-      {
-        "@type": "LocationFeatureSpecification",
-        name: "No se permite fumar",
-        value: true,
-      },
+    name: "Suite de Lujo — Pure House Marrakech",
+    description:
+      "Suite de lujo espaciosa y elegante para dos personas en Pure House Marrakech, riad boutique solo para adultos en la Medina.",
+    bedType: "King",
+    numberOfBeds: 1,
+    maxOccupancy: 2,
+    priceEur: 330,
+    image: "/images/king-suite-honeymoon-riad-marrakech-pure-house.webp",
+    amenities: [
+      "Baño privado con ducha",
+      "Wi-Fi",
+      "Aire acondicionado con control individual",
+      "Secador de pelo",
+      "Caja fuerte en la habitación",
+      "Smart TV con servicios de streaming",
+      "Smartphone local gratuito",
+      "Ropa de cama de alta calidad",
+      "No se permite fumar",
     ],
-
-    containedInPlace: {
-      "@type": "Hotel",
-      "@id": "https://purehousemarrakech.com/es/#hotel",
-      name: "Pure House Marrakech",
-      url: "https://purehousemarrakech.com/es/",
-    },
-  };
+    homeName: "Inicio",
+    homeUrl: "https://purehousemarrakech.com/es/",
+    roomCrumbName: "Suites",
+  });
   return (
     <div className="relative flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd),
+          __html: safeJsonLdReplacer(jsonLd),
         }}
       />
-      <Navbar path="/suites" second_path={"/fr/suites"} change={true} />
+      <Navbar path="/suites/" second_path="/fr/suites/" es_path="/es/suites/" change={true} />
       <Intro />
       <RoomBookingCTA
         roomName="Suite"
@@ -194,7 +131,7 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
-      <Footer path="/suites" second_path={"/fr/suites"} />
+      <Footer path="/suites/" second_path="/fr/suites/" es_path="/es/suites/" />
     </div>
   );
 };

@@ -5,25 +5,27 @@ import Intro from "./components/Intro";
 import Ameneties from "./components/Ameneties";
 import RoomBookingCTA from "@/components/RoomBookingCTA";
 import WhyBookDirect from "@/components/WhyBookDirect";
+import { getRoomJsonLd, safeJsonLdReplacer } from "@/lib/jsonLd";
 
 export const metadata = {
-  title: "Chambres Deluxe | Riad Boutique de Luxe à Marrakech",
+  title: {
+    absolute: "Chambres Deluxe avec Lit King à Marrakech (dès 280 €) | Pure House",
+  },
   description:
-    "Détendez-vous dans nos Chambres Deluxe au Pure House, un riad de luxe pour adultes dans la Médina de Marrakech. Profitez de lits king-size, de salles de bains en tadelakt et d'une décoration marocaine romantique.",
+    "Détendez-vous dans nos Chambres Deluxe au Pure House, riad adults-only en Médina. Lit king-size, salle de bain en tadelakt, climatisation et petit-déjeuner inclus.",
   alternates: {
     canonical: "https://purehousemarrakech.com/fr/deluxe/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/deluxe/",
-      "fr-FR": "https://purehousemarrakech.com/fr/deluxe/",
-      "es-ES": "https://purehousemarrakech.com/es/deluxe/",
+      en: "https://purehousemarrakech.com/deluxe/",
+      fr: "https://purehousemarrakech.com/fr/deluxe/",
+      es: "https://purehousemarrakech.com/es/deluxe/",
       "x-default": "https://purehousemarrakech.com/deluxe/",
     },
   },
   openGraph: {
-    title:
-      "Chambres Deluxe | Riad Boutique de Luxe à Marrakech | Pure House Medina",
+    title: "Chambres Deluxe avec Lit King à Marrakech (dès 280 €) | Pure House",
     description:
-      "Détendez-vous dans nos Chambres Deluxe au Pure House, un riad de luxe pour adultes dans la Médina de Marrakech. Profitez de lits king-size, de salles de bains en tadelakt et d'une décoration marocaine romantique.",
+      "Détendez-vous dans nos Chambres Deluxe au Pure House, riad adults-only en Médina. Lit king-size, salle de bain en tadelakt et décoration romantique.",
     url: "https://purehousemarrakech.com/fr/deluxe/",
     siteName: "Pure House Marrakech",
     images: [
@@ -83,35 +85,29 @@ const benefits = [
 ];
 
 const page = () => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "HotelRoom",
-    name: "Chambre Deluxe dans un Boutique-Hôtel de Luxe à Marrakech",
-    description:
-      "Détendez-vous dans nos spacieuses Chambres Deluxe équipées de lits king-size, de salles de bains traditionnelles en tadelakt marocain et d'une décoration romantique.",
+  const jsonLd = getRoomJsonLd({
     url: "https://purehousemarrakech.com/fr/deluxe/",
-    bed: {
-      "@type": "BedDetails",
-      typeOfBed: "deluxe",
-      numberOfBeds: "1",
-    },
-    occupancy: {
-      "@type": "QuantitativeValue",
-      value: 2,
-    },
-    image: [
-      "https://purehousemarrakech.com/images/luxury-deluxe-room-boutique-hotel-marrakech.webp",
-    ],
-  };
+    name: "Chambre Deluxe — Pure House Marrakech",
+    description:
+      "Chambres Deluxe spacieuses équipées d'un lit king-size, d'une salle de bain traditionnelle en tadelakt et d'une décoration marocaine raffinée.",
+    bedType: "King",
+    numberOfBeds: 1,
+    maxOccupancy: 2,
+    priceEur: 280,
+    image: "/images/luxury-deluxe-room-boutique-hotel-marrakech.webp",
+    homeName: "Accueil",
+    homeUrl: "https://purehousemarrakech.com/fr/",
+    roomCrumbName: "Chambres Deluxe",
+  });
   return (
     <div className="relative flex flex-col">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(jsonLd),
+          __html: safeJsonLdReplacer(jsonLd),
         }}
       />
-      <Navbar path="/deluxe" second_path={"/es/deluxe"} change={true} />
+      <Navbar path="/deluxe/" second_path="/es/deluxe/" fr_path="/fr/deluxe/" change={true} />
       <Intro />
       <RoomBookingCTA
         roomName="Chambre Deluxe"
@@ -127,7 +123,7 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
-      <Footer path="/deluxe" second_path={"/es/deluxe"} />
+      <Footer path="/deluxe/" second_path="/es/deluxe/" fr_path="/fr/deluxe/" />
     </div>
   );
 };

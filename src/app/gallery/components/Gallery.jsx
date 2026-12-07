@@ -28,7 +28,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
       currentUrl
     )}&media=${encodeURIComponent(
       absoluteImageUrl
-    )}&description=${encodeURIComponent(altText || "Le Salama Marrakech")}`;
+    )}&description=${encodeURIComponent(altText || "Pure House Marrakech")}`;
 
     window.open(pinUrl, "_blank", "width=750,height=600,scrollbars=yes");
   };
@@ -44,7 +44,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
             <motion.figure
               key={image.src}
               className="flex flex-col aspect-3/4"
-              initial={{ opacity: 0, y: 35 }}
+              initial={isPriority ? false : { opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{
@@ -100,8 +100,8 @@ export default function Gallery({ images, currentPage, totalImages }) {
           <Link
             href={
               currentPage === 2
-                ? "/gallery"
-                : `/gallery/page/${currentPage - 1}`
+                ? "/gallery/"
+                : `/gallery/page/${currentPage - 1}/`
             }
             className="hover:text-black transition-colors"
           >
@@ -115,7 +115,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
           {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
             <Link
               key={`page-${page}`}
-              href={page === 1 ? "/gallery" : `/gallery/page/${page}`}
+              href={page === 1 ? "/gallery/" : `/gallery/page/${page}/`}
               className={`transition-colors px-1 ${
                 currentPage === page
                   ? "font-semibold text-black underline underline-offset-8 decoration-1"
@@ -129,7 +129,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
 
         {currentPage < totalPages ? (
           <Link
-            href={`/gallery/page/${currentPage + 1}`}
+            href={`/gallery/page/${currentPage + 1}/`}
             className="hover:text-black transition-colors"
           >
             Next &rarr;

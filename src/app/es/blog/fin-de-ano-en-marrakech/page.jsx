@@ -7,7 +7,7 @@ const locale = "es";
 const data = newYearBlogData[locale];
 
 export const metadata = {
-  title: data.metaTitle,
+  title: { absolute: data.metaTitle },
   description: data.metaDescription,
   alternates: {
     canonical: data.canonicalUrl,

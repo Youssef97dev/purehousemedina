@@ -3,9 +3,9 @@ import React from "react";
 const Intro = () => {
   return (
     <div className="w-full flex flex-col justify-center items-center gap-8 mt-24 lg:mt-32">
-      <h3 className="text-[28px] leading-[34px] text-riad_primary font-light">
-        Habitaciones con Patio Íntimo: Un Acogedor Refugio en la Medina
-      </h3>
+      <h1 className="text-[28px] leading-[34px] text-riad_primary font-light text-center px-5">
+        Habitaciones Estándar con Patio en la Medina de Marrakech
+      </h1>
       <p className="text-riad_primary text-[14px] leading-[21px] px-5 md:px-80 lg:px-96 text-center">
         Pasa directamente de la <strong>energía vibrante de Marrakech</strong> a
         tu <strong>acogedor refugio con aire acondicionado</strong>. Con acceso

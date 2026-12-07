@@ -5,28 +5,18 @@ import Intro from "./components/Intro";
 import Shooting from "./components/Shooting";
 
 export const metadata = {
-  title: "Sesiones Fotográficas en Marrakech | Estudio Riad de Lujo",
+  title: {
+    absolute: "Sesiones Fotográficas en Riad de Lujo en Marrakech | Pure House",
+  },
   description:
-    "Descubre Pure House Marrakech como escenario privado para sesiones fotográficas exclusivas. Un riad boutique de lujo solo para adultos en la Medina, ideal para bodas, lunas de miel, editoriales y fotografía de lifestyle.",
-  keywords: [
-    "sesiones fotográficas Marrakech",
-    "sesión de fotos Marrakech",
-    "fotoshoot Marrakech",
-    "sesión fotográfica en un riad Marrakech",
-    "sesión de fotos riad Marrakech",
-    "fotografía de bodas Marrakech",
-    "fotografía editorial Marrakech",
-    "fotografía de lifestyle Marrakech",
-    "riad de lujo Marrakech",
-    "riad boutique solo para adultos Marrakech",
-    "Pure House Marrakech",
-  ],
+    "Descubre Pure House Marrakech como escenario privado para sesiones fotográficas exclusivas en la Medina: bodas, editoriales, moda y lifestyle con luz natural.",
   alternates: {
     canonical: "https://purehousemarrakech.com/es/sesiones-fotograficas/",
     languages: {
       en: "https://purehousemarrakech.com/photoshooting/",
       fr: "https://purehousemarrakech.com/fr/photoshooting/",
       es: "https://purehousemarrakech.com/es/sesiones-fotograficas/",
+      "x-default": "https://purehousemarrakech.com/photoshooting/",
     },
   },
   openGraph: {
@@ -61,13 +51,18 @@ const page = () => {
   return (
     <div className="relative flex flex-col">
       <Navbar
-        path="/photoshooting"
-        second_path="/fr/photoshooting"
+        path="/photoshooting/"
+        second_path="/fr/photoshooting/"
+        es_path="/es/sesiones-fotograficas/"
         change={true}
       />
       <Intro />
       <Shooting />
-      <Footer path="/photoshooting" second_path="/fr/photoshooting" />
+      <Footer
+        path="/photoshooting/"
+        second_path="/fr/photoshooting/"
+        es_path="/es/sesiones-fotograficas/"
+      />
     </div>
   );
 };

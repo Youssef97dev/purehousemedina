@@ -1,0 +1,10 @@
+Analyze the attached Google Search Console screenshots alongside our entire codebase. Do not modify any project files yet. Create a detailed, prioritized report saved as SEO_AUDIT_REPORT.md with an action plan to rank for both our core keywords and high-intent competitor/nearby venue searches (specifically: "Fairmont" / "Fairmont Royal Palm Marrakech", "Kasbah d'If", and "Beldi Country Club").
+
+Structure the report into 5 sections:
+1. Critical Indexing & Technical Blockers: Diagnose excluded/error URLs from GSC, canonical tags, robots.txt, sitemap, and internal linking.
+2. Core Keyword Optimization (Quick Wins): Analyze GSC queries in positions 8–20 and high-impression/low-CTR pages. Provide exact current vs. proposed title tags, meta descriptions, and H1s.
+3. Competitor & Alternative Keyword Strategy ("Fairmont", "Kasbah d'If", "Beldi Country Club"): Audit our existing content/blog routes and propose dedicated comparison guides, day-pass/stay alternatives, and itinerary pages (e.g., "[Our Brand] vs. Beldi Country Club", "Fairmont Royal Palm Day Pass Alternatives", "Agafay & Lake Takerkoust Guide featuring Kasbah d'If") without keyword stuffing.
+4. Internal Linking & Content Silo Plan: Map out how new comparison/guide pages will link back to our core booking/service pages to pass ranking authority.
+5. Schema.org JSON-LD & Core Web Vitals: Identify missing structured data (Hotel/Resort, Restaurant, FAQPage, Article) and performance bottlenecks.
+
+For every item, include the exact file path, target keywords, and concrete implementation steps.

@@ -3,9 +3,9 @@ import React from "react";
 const Intro = () => {
   return (
     <div className="w-full flex flex-col justify-center items-center gap-8 mt-24 lg:mt-32">
-      <h3 className="text-[28px] leading-[34px] text-riad_primary font-light">
-        Suites de Lujo: Tu Refugio Espacioso en Marrakech
-      </h3>
+      <h1 className="text-[28px] leading-[34px] text-riad_primary font-light text-center px-5">
+        Suites de Lujo: Tu Refugio Espacioso en la Medina de Marrakech
+      </h1>
       <p className="text-riad_primary text-[14px] leading-[21px] px-5 md:px-80 lg:px-96 text-center">
         Relájate en nuestros espacios más amplios y elegantes. Diseñadas
         exclusivamente para dos personas, nuestras{" "}

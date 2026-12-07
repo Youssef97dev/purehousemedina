@@ -15,7 +15,7 @@ export default function HotelRunnerSearch() {
         href="https://d2uyahi4tkntqv.cloudfront.net/assets/search_widget.css?v=1.0.0"
       />
 
-      <div id="hr_search_widget" />
+      <div id="hr_search_widget" className="min-h-[76px]" />
 
       <Script
         id="hr_widget_script"

@@ -2,9 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import "swiper/css";
-@import "swiper/css/navigation";
-
 @font-face {
   font-family: "NotoSerif";
   src: url("./fonts/NotoSerif-Regular.woff2") format("woff2");

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const About = () => {
   return (
-    <section className="w-full h-full px-6 py-12" aria-labelledby="about-main-heading">
+    <section id="about" className="w-full h-full px-6 py-12" aria-labelledby="about-main-heading">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 lg:gap-8 items-center">
         {/* Right column in DOM / Left column on desktop / Top on mobile */}
         <div className="w-full h-full flex flex-col justify-between gap-16 order-1 lg:order-2">
@@ -13,7 +13,7 @@ const About = () => {
               id="about-main-heading"
               className="text-[31px] leading-[34px] font-light text-riad_primary border-b-[0.2px] border-riad_primary pb-6"
             >
-              Adults-Only Luxury Riad in the Heart of Marrakech Medina.
+              Pure House Marrakech: Adults-Only Luxury Riad in the Medina
             </h1>
             <div className="text-riad_primary text-[14px] leading-[21px] font-light space-y-3">
               <p>
@@ -29,24 +29,38 @@ const About = () => {
                 A peaceful <strong>retreat in the Medina</strong>, ideal for
                 couples and sophisticated guests. Explore our handcrafted{" "}
                 <Link
-                  href="/standard"
+                  href="/standard/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Standard Rooms
                 </Link>
                 , serene{" "}
                 <Link
-                  href="/deluxe"
+                  href="/deluxe/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Deluxe Rooms
                 </Link>
                 , and romantic{" "}
                 <Link
-                  href="/suites"
+                  href="/suites/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
                   Suites
+                </Link>
+                , or explore our{" "}
+                <Link
+                  href="/adults-only/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  adults-only experience
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/blog/"
+                  className="underline hover:text-riad_secondary transition-colors"
+                >
+                  Marrakech Medina travel guides
                 </Link>
                 .{" "}
                 <Link

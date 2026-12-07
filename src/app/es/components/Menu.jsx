@@ -6,7 +6,7 @@ import { RiArrowDownSLine } from "react-icons/ri";
 import { MdLanguage } from "react-icons/md";
 import Image from "next/image";
 
-const Menu = ({ setIsOpen, path, second_path }) => {
+const Menu = ({ setIsOpen, path, second_path, es_path = "/es/" }) => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
   return (
     <div className="w-full flex flex-col justify-center items-center ">
@@ -18,7 +18,7 @@ const Menu = ({ setIsOpen, path, second_path }) => {
           <IoIosClose size={35} />
         </div>
         <div className="w-full flex justify-center items-center pb-2">
-          <Link href="/es">
+          <Link href="/es/">
             <Image
               src="/riad/riad-logo-black.png"
               width={300}
@@ -68,7 +68,7 @@ const Menu = ({ setIsOpen, path, second_path }) => {
                 </Link>
               </li>
               <li className="px-2 py-2 rounded-lg cursor-pointer hover:bg-riad_secondary transition-all duration-200 ease-in-out font-light text-riad_primary">
-                <Link rel="alternate" hrefLang="es" lang="es" href="/es/">
+                <Link rel="alternate" hrefLang="es" lang="es" href={es_path || "/es/"}>
                   {"ES"}
                 </Link>
               </li>

@@ -2,15 +2,17 @@ import React from "react";
 import Container from "./components/Container";
 
 export const metadata = {
-  title: "Galerie Photos | Riad de Luxe à Marrakech Médina",
+  title: {
+    absolute: "Galerie Photos — Patio, Suites & Rooftop | Pure House Marrakech",
+  },
   description:
-    "Découvrez en images la beauté du Pure House Marrakech. Explorez les photos de nos suites de luxe pour adultes, notre piscine sereine et notre superbe terrasse sur le toit.",
+    "Découvrez en 45 photos le Pure House Marrakech : suites de luxe pour adultes, piscine sereine dans le patio, hammam traditionnel et toit-terrasse en Médina.",
   alternates: {
     canonical: "https://purehousemarrakech.com/fr/gallery/",
     languages: {
-      "en-US": "https://purehousemarrakech.com/gallery/",
-      "fr-FR": "https://purehousemarrakech.com/fr/gallery/",
-      "es-ES": "https://purehousemarrakech.com/es/galería/",
+      en: "https://purehousemarrakech.com/gallery/",
+      fr: "https://purehousemarrakech.com/fr/gallery/",
+      es: "https://purehousemarrakech.com/es/galería/",
       "x-default": "https://purehousemarrakech.com/gallery/",
     },
   },

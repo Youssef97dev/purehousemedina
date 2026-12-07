@@ -36,15 +36,6 @@ export const metadata = {
       "https://purehousemarrakech.com/images/traditional-moroccan-riad-experience.webp",
     ],
   },
-  alternates: {
-    canonical: "https://purehousemarrakech.com/",
-    languages: {
-      en: "https://purehousemarrakech.com/",
-      fr: "https://purehousemarrakech.com/fr/",
-      es: "https://purehousemarrakech.com/es/",
-      "x-default": "https://purehousemarrakech.com/",
-    },
-  },
   robots: {
     index: true,
     follow: true,
@@ -60,8 +51,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
-      <GoogleAnalytics gaId="G-THT4VYHKCK" />
+      <body>
+        {children}
+        <GoogleAnalytics gaId="G-THT4VYHKCK" />
+      </body>
     </html>
   );
 }
