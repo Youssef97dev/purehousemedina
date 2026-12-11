@@ -14,6 +14,7 @@ import Footer from "./Footer";
 import ButtonWtsp from "./ButtonWtsp";
 import GoogleReviews from "./GoogleReviews";
 import ButtonBook from "./ButtonBook";
+import NewYearPopup from "./home/NewYearPopup";
 
 const Loader = () => {
   return (
@@ -28,7 +29,6 @@ const Loader = () => {
       <LocationGuide locale="en" />
       <Attractions locale="en" />
       <FaqSection locale="en" />
-      <BookingCtaBand locale="en" />
       <GoogleReviews
         title="What Our Guests Say"
         subtitle="Guest Reviews"
@@ -43,6 +43,7 @@ const Loader = () => {
         <ButtonWtsp />
       </div>
       <ButtonBook text={"Book Now"} />
+      <NewYearPopup locale="en" />
     </div>
   );
 };
