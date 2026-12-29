@@ -147,7 +147,7 @@ export function getHomeJsonLd(locale = "en") {
           value: true,
         },
       ],
-      priceRange: "From â‚¬230 per night",
+      priceRange: "From €230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       aggregateRating: {
@@ -261,7 +261,7 @@ export function getNewYearBlogJsonLd(locale = "en") {
       },
       hasMap: "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
       availableLanguage: ["English", "French", "Spanish"],
-      priceRange: "From â‚¬230 per night",
+      priceRange: "From €230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       parentOrganization: {
@@ -403,7 +403,7 @@ export function getWhereToStayBlogJsonLd(locale = "en") {
       },
       hasMap: "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
       availableLanguage: ["English", "French", "Spanish"],
-      priceRange: "From â‚¬230 per night",
+      priceRange: "From €230 per night",
       checkinTime: "15:00",
       checkoutTime: "12:00",
       parentOrganization: {
@@ -686,9 +686,9 @@ export function getAdultsOnlyJsonLd(locale = "en") {
       homeUrl: `${baseUrl}/fr/`,
       homeName: "Accueil",
       crumbName: "Adults Only",
-      name: "Riad RÃ©servÃ© aux Adultes Ã  Marrakech pour Couples | Pure House",
+      name: "Riad Réservé aux Adultes à Marrakech pour Couples | Pure House",
       description:
-        "Sanctuaire 18+ sans enfants dans la MÃ©dina de Marrakech. Piscine paisible, hammam privÃ©, dÃ®ners aux chandelles sur le rooftop et suites romantiques.",
+        "Sanctuaire 18+ sans enfants dans la Médina de Marrakech. Piscine paisible, hammam privé, dîners aux chandelles sur le rooftop et suites romantiques.",
     },
     es: {
       url: `${baseUrl}/es/solo-adultos/`,
@@ -758,7 +758,7 @@ export function getBestRiadsJsonLd() {
         mainEntityOfPage: url,
         inLanguage: "en",
         datePublished: "2026-06-19",
-        dateModified: "2026-12-07",
+        dateModified: "2026-12-29",
         author: {
           "@type": "Organization",
           "@id": `${baseUrl}/#organization`,

@@ -12,20 +12,21 @@ const SectionSt = () => {
           </h2>
           <div className="leading-relaxed space-y-6 text-riad_primary text-[14px] font-light">
             <p>
-              There is an unmatched geographical advantage to staying in a riad
-              marrakech medina rather than a standard resort on the outskirts of
-              town. You are positioned mere steps away from the vibrant energy
-              of Jemaa el-Fnaa and the labyrinthine souks, allowing you to
-              easily immerse yourself in the {"city's"} lively pulse.
+              There is an unmatched geographical advantage to staying in a
+              luxury riad inside the Marrakech Medina rather than a large resort
+              on the outskirts of town. You are positioned a 5-minute walk from
+              the energy of Jemaa el-Fna, the historic souks, Bahia Palace, and
+              Koutoubia Mosque—with no daily taxis required to reach the cultural
+              center.
             </p>
             <p>
-              Yet, the true magic happens the moment you step through the heavy,
-              carved doors of your riad. The chaotic symphony of the streets
-              instantly fades, replaced by the soothing acoustics of a courtyard
-              water feature and complete silence. It is this profound
-              contrast—immediate access to {"Marrakech's"} beating heart coupled
-              with an ultra-private, serene retreat—that makes the authentic
-              riad experience so highly sought after.
+              Yet the real contrast happens the moment you step through the
+              carved wooden doors of your riad. Street noise disappears,
+              replaced by inward-facing courtyard architecture, birdsong, and
+              tranquil plunge-pool acoustics. That balance—immediate walkable
+              access to Marrakech&apos;s historic heart paired with a private,
+              silent sanctuary—is why discerning couples consistently choose a
+              Medina riad over a conventional hotel.
             </p>
           </div>
         </div>

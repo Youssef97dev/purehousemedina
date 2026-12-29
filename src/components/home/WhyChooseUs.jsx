@@ -1,8 +1,61 @@
 import React from "react";
+import Link from "next/link";
 import { homeContent } from "@/data/homeContent";
+
+const QUICK_FACTS = {
+  en: {
+    heading: "Pure House Marrakech at a Glance",
+    facts: [
+      { label: "Concept", value: "Adults-Only Boutique Riad (18+)" },
+      { label: "Location", value: "Medina · 500 m (5 min walk) to Jemaa el-Fna" },
+      { label: "Direct Rates", value: "From €230 / night · Daily breakfast included" },
+      { label: "Wellness & Spaces", value: "Courtyard plunge pool, private hammam & rooftop" },
+      { label: "Guest Rating", value: "4.9★ on Google · English, French & Spanish team" },
+      { label: "Check-in / Out", value: "Check-in 15:00 · Check-out 12:00" },
+    ],
+    links: [
+      { href: "/adults-only/", label: "Explore our Adults-Only Retreat" },
+      { href: "/suites/", label: "View Luxury Suites" },
+      { href: "/blog/where-to-stay-in-marrakech-medina/", label: "Read our Medina Guide" },
+    ],
+  },
+  fr: {
+    heading: "Pure House Marrakech en un coup d’œil",
+    facts: [
+      { label: "Concept", value: "Riad Boutique Adults-Only (18+)" },
+      { label: "Emplacement", value: "Médina · à 500 m (5 min à pied) de Jemaa el-Fna" },
+      { label: "Tarifs directs", value: "Dès 230 € / nuit · Petit-déjeuner inclus" },
+      { label: "Bien-être & Espaces", value: "Bassin dans le patio, hammam privé & rooftop" },
+      { label: "Note clients", value: "4,9★ sur Google · Équipe FR, EN & ES" },
+      { label: "Arrivée / Départ", value: "Check-in 15h00 · Check-out 12h00" },
+    ],
+    links: [
+      { href: "/fr/adults-only/", label: "Découvrir l’expérience Adults-Only" },
+      { href: "/fr/suites/", label: "Voir les Suites de Luxe" },
+      { href: "/fr/blog/ou-loger-medina-marrakech-choisir-riad/", label: "Guide : où dormir en Médina" },
+    ],
+  },
+  es: {
+    heading: "Pure House Marrakech de un vistazo",
+    facts: [
+      { label: "Concepto", value: "Riad Boutique Solo Adultos (+18)" },
+      { label: "Ubicación", value: "Medina · a 500 m (5 min a pie) de Jemaa el-Fna" },
+      { label: "Tarifa directa", value: "Desde 230 € / noche · Desayuno diario incluido" },
+      { label: "Bienestar y Espacios", value: "Piscina en el patio, hammam privado y azotea" },
+      { label: "Valoración", value: "4,9★ en Google · Equipo ES, EN y FR" },
+      { label: "Check-in / Out", value: "Check-in 15:00 · Check-out 12:00" },
+    ],
+    links: [
+      { href: "/es/solo-adultos/", label: "Explorar la experiencia Solo Adultos" },
+      { href: "/es/suites/", label: "Ver Suites de Lujo" },
+      { href: "/es/blog/donde-alojarse-medina-marrakech-elegir-riad/", label: "Guía: dónde alojarse en la Medina" },
+    ],
+  },
+};
 
 export default function WhyChooseUs({ locale = "en" }) {
   const content = homeContent[locale]?.whyChoose || homeContent.en.whyChoose;
+  const quick = QUICK_FACTS[locale] || QUICK_FACTS.en;
 
   return (
     <section
@@ -46,6 +99,39 @@ export default function WhyChooseUs({ locale = "en" }) {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Structured Quick Facts Bar (Helpful for Guests & AI Search Clarity) */}
+        <div className="mt-12 border-[0.2px] border-riad_secondary/50 p-6 lg:p-8">
+          <h3 className="text-[12px] uppercase tracking-[0.25em] text-riad_secondary mb-6 text-center">
+            {quick.heading}
+          </h3>
+          <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 text-[13px]">
+            {quick.facts.map((fact) => (
+              <div
+                key={fact.label}
+                className="border-l border-riad_secondary/40 pl-4 space-y-1"
+              >
+                <dt className="text-[10px] uppercase tracking-[0.2em] text-riad_secondary">
+                  {fact.label}
+                </dt>
+                <dd className="font-light text-riad_primary leading-[20px]">
+                  {fact.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <div className="mt-6 pt-5 border-t border-riad_secondary/25 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[12px] font-light text-riad_primary">
+            {quick.links.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="underline underline-offset-4 hover:text-riad_secondary transition-colors"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
         </div>
       </div>
     </section>

@@ -200,7 +200,7 @@ const Navbar = ({ path, second_path, es_path = "/es/", change = false }) => {
                       </li>
                       <li>
                         <Link
-                          href="/es/galería/"
+                          href="/es/galeria/"
                           className="hover:text-riad_primary transition-all duration-200 ease-in-out"
                         >
                           Galería

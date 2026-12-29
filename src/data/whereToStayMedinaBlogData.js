@@ -17,9 +17,9 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Where to Stay in Marrakech Medina: Neighborhood & Riad Guide | Pure House",
+    metaTitle: "Where to Stay in Marrakech Medina (2027): Best Areas & Riads | Pure House",
     metaDescription:
-      "Compare Marrakech Medina neighborhoods (Mouassine, Kasbah, Jemaa el-Fna, Riad Zitoun) and 6 practical criteria for choosing a quiet, authentic luxury riad.",
+      "Compare Marrakech Medina neighborhoods (Mouassine, Kasbah, Jemaa el-Fna, Riad Zitoun) & 6 practical tips to pick a quiet, adults-only luxury riad from €230/night.",
     targetKeywords: [
       "where to stay in the marrakech medina",
       "how to choose the right riad",
@@ -28,9 +28,9 @@ export const whereToStayMedinaBlogData = {
       "adults only riad marrakech",
     ],
     readingTime: "9 min read",
-    updatedDate: "October 2026",
+    updatedDate: "December 2026",
     publishDate: "2026-10-19",
-    modifiedDate: "2026-10-19",
+    modifiedDate: "2026-12-29",
     breadcrumbs: [
       { name: "Home", url: "https://purehousemarrakech.com/" },
       {
@@ -389,9 +389,9 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Où Dormir dans la Médina de Marrakech : Choisir son Riad | Pure House",
+    metaTitle: "Où Dormir dans la Médina de Marrakech (2027) : Quartiers & Riads | Pure House",
     metaDescription:
-      "Où loger dans la Médina de Marrakech ? Découvrez notre guide complet pour choisir le riad idéal, comparer les quartiers et savourer le calme adults-only de Pure House.",
+      "Mouassine, Kasbah, Jemaa el-Fna ou Riad Zitoun : comparez les quartiers de la Médina de Marrakech et suivez nos 6 critères pour choisir un riad calme adults-only.",
     targetKeywords: [
       "où dormir dans la médina de marrakech",
       "comment choisir un riad à marrakech",
@@ -400,9 +400,9 @@ export const whereToStayMedinaBlogData = {
       "riad adults only marrakech",
     ],
     readingTime: "9 min de lecture",
-    updatedDate: "Octobre 2026",
+    updatedDate: "Décembre 2026",
     publishDate: "2026-10-19",
-    modifiedDate: "2026-10-19",
+    modifiedDate: "2026-12-29",
     breadcrumbs: [
       { name: "Accueil", url: "https://purehousemarrakech.com/fr/" },
       {
@@ -764,9 +764,9 @@ export const whereToStayMedinaBlogData = {
       "x-default":
         "https://purehousemarrakech.com/blog/where-to-stay-in-marrakech-medina/",
     },
-    metaTitle: "Dónde Alojarse en la Medina de Marrakech: Guía de Riads | Pure House",
+    metaTitle: "Dónde Alojarse en la Medina de Marrakech (2027): Barrios y Riads | Pure House",
     metaDescription:
-      "Descubre dónde alojarte en la Medina de Marrakech. Guía para elegir el riad adecuado, mejores barrios y la serenidad sólo para adultos de Pure House.",
+      "Compara los mejores barrios de la Medina de Marrakech (Mouassine, Kasbah, Jemaa el-Fna, Riad Zitoun) y 6 criterios clave para elegir un riad tranquilo solo adultos.",
     targetKeywords: [
       "dónde alojarse en la medina de marrakech",
       "cómo elegir el riad adecuado en marrakech",
@@ -775,9 +775,9 @@ export const whereToStayMedinaBlogData = {
       "riad solo adultos marrakech",
     ],
     readingTime: "9 min de lectura",
-    updatedDate: "Octubre 2026",
+    updatedDate: "Diciembre 2026",
     publishDate: "2026-10-19",
-    modifiedDate: "2026-10-19",
+    modifiedDate: "2026-12-29",
     breadcrumbs: [
       { name: "Inicio", url: "https://purehousemarrakech.com/es/" },
       {

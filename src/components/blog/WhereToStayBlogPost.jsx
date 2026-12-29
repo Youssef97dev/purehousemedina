@@ -18,9 +18,51 @@ import FooterFR from "@/app/fr/components/Footer";
 import FooterES from "@/app/es/components/Footer";
 
 const ROOM_LINKS_BY_LOCALE = {
-  en: { label: "Accommodations:", suites: "/suites/", deluxe: "/deluxe/", standard: "/standard/" },
-  fr: { label: "Hébergements :", suites: "/fr/suites/", deluxe: "/fr/deluxe/", standard: "/fr/standard/" },
-  es: { label: "Habitaciones:", suites: "/es/suites/", deluxe: "/es/deluxe/", standard: "/es/estandar/" },
+  en: {
+    label: "Explore Pure House:",
+    suites: "/suites/",
+    deluxe: "/deluxe/",
+    standard: "/standard/",
+    adultsOnly: "/adults-only/",
+    adultsOnlyLabel: "Adults-Only Experience",
+    quickTitle: "Quick Summary: Choosing Your Base in Marrakech Medina",
+    quickItems: [
+      { area: "Near Jemaa el-Fna / Riad Zitoun", bestFor: "First-time visitors & walkers", note: "5-min walk to souks, Koutoubia & Bahia Palace; choose a quiet side derb." },
+      { area: "Mouassine", bestFor: "Design lovers & boutique cafes", note: "Central artisanal quarter with galleries and restaurants." },
+      { area: "Kasbah", bestFor: "Calm local atmosphere", note: "Near Saadian Tombs & Royal Palace, slightly south of the main souks." },
+      { area: "Guéliz / Hivernage (Outside Medina)", bestFor: "Large resort hotels", note: "Wide boulevards and modern malls, but requires taxis to reach the Medina." },
+    ],
+  },
+  fr: {
+    label: "Découvrir Pure House :",
+    suites: "/fr/suites/",
+    deluxe: "/fr/deluxe/",
+    standard: "/fr/standard/",
+    adultsOnly: "/fr/adults-only/",
+    adultsOnlyLabel: "Expérience Adults-Only",
+    quickTitle: "En bref : quel quartier choisir dans la Médina de Marrakech ?",
+    quickItems: [
+      { area: "Près de Jemaa el-Fna / Riad Zitoun", bestFor: "Premier séjour & visites à pied", note: "À 5 min à pied des souks, de la Koutoubia et du Palais Bahia ; privilégiez un derb calme." },
+      { area: "Mouassine", bestFor: "Amateurs de design & bonnes tables", note: "Quartier central réputé pour ses galeries et cafés de charme." },
+      { area: "Kasbah", bestFor: "Atmosphère locale paisible", note: "Proche des Tombeaux Saadiens et du Palais Royal, au sud de la Médina." },
+      { area: "Guéliz / Hivernage (Hors Médina)", bestFor: "Grands hôtels resorts", note: "Avenues modernes, mais déplacements en taxi nécessaires pour la Médina." },
+    ],
+  },
+  es: {
+    label: "Explorar Pure House:",
+    suites: "/es/suites/",
+    deluxe: "/es/deluxe/",
+    standard: "/es/estandar/",
+    adultsOnly: "/es/solo-adultos/",
+    adultsOnlyLabel: "Experiencia Solo Adultos",
+    quickTitle: "Resumen rápido: qué zona elegir en la Medina de Marrakech",
+    quickItems: [
+      { area: "Cerca de Jemaa el-Fna / Riad Zitoun", bestFor: "Primera visita y explorar a pie", note: "A 5 min a pie de los zocos, Koutoubia y Palacio Bahía; elige un derb tranquilo." },
+      { area: "Mouassine", bestFor: "Diseño y restaurantes boutique", note: "Barrio céntrico con galerías artesanales y cafés con encanto." },
+      { area: "Kasbah", bestFor: "Ambiente local relajado", note: "Cerca de las Tumbas Saadíes y el Palacio Real, al sur de la Medina." },
+      { area: "Guéliz / Hivernage (Fuera de la Medina)", bestFor: "Grandes hoteles resort", note: "Avenidas modernas, pero requiere taxi para visitar la Medina." },
+    ],
+  },
 };
 
 // Real Google Review Stars Component
@@ -227,6 +269,30 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
 
           {/* Article Body */}
           <article className="lg:col-span-8 order-1 lg:order-2 space-y-16">
+            {/* QUICK SUMMARY CARD (User Scannability + AI/GEO Clarity) */}
+            <section
+              aria-label={roomLinks.quickTitle}
+              className="bg-[#edeae6] border border-riad_secondary/35 rounded-lg p-6 md:p-7 space-y-4"
+            >
+              <h2 className="text-base md:text-lg font-serif font-light text-riad_primary">
+                {roomLinks.quickTitle}
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs leading-relaxed">
+                {roomLinks.quickItems.map((item) => (
+                  <div
+                    key={item.area}
+                    className="bg-riad_background/75 border border-riad_secondary/20 rounded p-3.5 space-y-1"
+                  >
+                    <p className="font-medium text-riad_primary">{item.area}</p>
+                    <p className="text-[11px] uppercase tracking-wider text-riad_secondary">
+                      {item.bestFor}
+                    </p>
+                    <p className="text-riad_primary/80 font-light">{item.note}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+
             {/* INTRO SECTION */}
             <section className="space-y-6 text-[15px] md:text-[16px] leading-[1.8] font-light text-riad_primary/95 border-b border-riad_secondary/25 pb-12">
               <p className="first-letter:text-5xl first-letter:font-serif first-letter:font-light first-letter:float-left first-letter:mr-3 first-letter:text-riad_primary leading-relaxed">
@@ -653,6 +719,12 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                   className="hover:text-white underline underline-offset-4 transition-colors"
                 >
                   {data.finalCta.standardLink}
+                </Link>
+                <Link
+                  href={roomLinks.adultsOnly}
+                  className="hover:text-white underline underline-offset-4 transition-colors"
+                >
+                  {roomLinks.adultsOnlyLabel}
                 </Link>
               </div>
             </section>

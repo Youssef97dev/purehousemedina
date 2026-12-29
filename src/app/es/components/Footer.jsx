@@ -47,7 +47,7 @@ const Footer = ({ path, second_path, es_path = "/es/" }) => {
                 </Link>
               </li>
               <li>
-                <Link href="/es/galería/" className="hover:text-riad_secondary transition-colors">
+                <Link href="/es/galeria/" className="hover:text-riad_secondary transition-colors">
                   Galería de Fotos
                 </Link>
               </li>

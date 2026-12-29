@@ -50,7 +50,8 @@ const POPUP_CONTENT = {
 };
 
 const WHATSAPP_NUMBER = "212682225235";
-const BOOKING_URL = "https://pure-house-marrakech.hotelrunner.com/bv3/search";
+const POPUP_EXPIRY_ISO = "2027-01-01T00:00:00Z";
+const POPUP_DISMISSED_KEY = "purehouse_nye2027_popup_dismissed";
 
 const NewYearPopup = ({ locale = "en" }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -58,12 +59,29 @@ const NewYearPopup = ({ locale = "en" }) => {
 
   const handleClose = useCallback(() => {
     setIsOpen(false);
+    try {
+      window.sessionStorage.setItem(POPUP_DISMISSED_KEY, "1");
+    } catch {
+      // Ignore storage errors in restricted browsing modes
+    }
   }, []);
 
   useEffect(() => {
+    if (Date.now() >= Date.parse(POPUP_EXPIRY_ISO)) {
+      return;
+    }
+
+    try {
+      if (window.sessionStorage.getItem(POPUP_DISMISSED_KEY) === "1") {
+        return;
+      }
+    } catch {
+      // Ignore storage errors in restricted browsing modes
+    }
+
     const timer = setTimeout(() => {
       setIsOpen(true);
-    }, 1000);
+    }, 3500);
 
     return () => clearTimeout(timer);
   }, []);

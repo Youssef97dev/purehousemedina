@@ -10,7 +10,7 @@ const Container = () => {
 
   const jsonLd = getGalleryJsonLd({
     locale: "es",
-    url: "https://purehousemarrakech.com/es/galería/",
+    url: "https://purehousemarrakech.com/es/galeria/",
     name: "Galería de Fotos de Pure House Marrakech | Riad de Lujo",
     description:
       "Explora la galería de fotos de Pure House Marrakech, un riad boutique de lujo solo para adultos en la Medina. Descubre nuestras habitaciones, piscina, hammam marroquí y terraza panorámica con vistas a Marrakech.",

@@ -11,7 +11,7 @@ export const metadata = {
     languages: {
       en: "https://purehousemarrakech.com/gallery/",
       fr: "https://purehousemarrakech.com/fr/gallery/",
-      es: "https://purehousemarrakech.com/es/galería/",
+      es: "https://purehousemarrakech.com/es/galeria/",
       "x-default": "https://purehousemarrakech.com/gallery/",
     },
   },

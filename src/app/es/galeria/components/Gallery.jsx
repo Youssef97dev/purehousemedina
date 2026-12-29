@@ -100,8 +100,8 @@ export default function Gallery({ images, currentPage, totalImages }) {
           <Link
             href={
               currentPage === 2
-                ? "/es/galería/"
-                : `/es/galería/page/${currentPage - 1}/`
+                ? "/es/galeria/"
+                : `/es/galeria/page/${currentPage - 1}/`
             }
             className="hover:text-black transition-colors"
           >
@@ -117,7 +117,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
           {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
             <Link
               key={`page-${page}`}
-              href={page === 1 ? "/es/galería/" : `/es/galería/page/${page}/`}
+              href={page === 1 ? "/es/galeria/" : `/es/galeria/page/${page}/`}
               className={`transition-colors px-1 ${
                 currentPage === page
                   ? "font-semibold text-black underline underline-offset-8 decoration-1"
@@ -131,7 +131,7 @@ export default function Gallery({ images, currentPage, totalImages }) {
 
         {currentPage < totalPages ? (
           <Link
-            href={`/es/galería/page/${currentPage + 1}/`}
+            href={`/es/galeria/page/${currentPage + 1}/`}
             className="hover:text-black transition-colors"
           >
             Siguiente &rarr;

@@ -26,7 +26,7 @@ export async function generateMetadata({ params }) {
       languages: {
         en: `https://purehousemarrakech.com/gallery/page/${page}/`,
         fr: canonicalUrl,
-        es: `https://purehousemarrakech.com/es/galería/page/${page}/`,
+        es: `https://purehousemarrakech.com/es/galeria/page/${page}/`,
         "x-default": `https://purehousemarrakech.com/gallery/page/${page}/`,
       },
     },

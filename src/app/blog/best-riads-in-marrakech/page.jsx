@@ -3,10 +3,10 @@ import Loader from "./components/Loader";
 
 export const metadata = {
   title: {
-    absolute: "Medina Riad vs. Marrakech Hotel: How to Choose | Pure House",
+    absolute: "Best Luxury Riads in Marrakech vs. Hotels (2027 Guide) | Pure House",
   },
   description:
-    "Comparing a luxury Medina riad with 5-star outskirts hotels in Marrakech: walkability, privacy, noise levels, pools, dining, and how to decide for your trip.",
+    "Comparing a luxury Medina riad with 5-star outskirts hotels in Marrakech: walkability, privacy, adults-only calm, hammam, pools, and how to choose for couples.",
   alternates: {
     canonical: "https://purehousemarrakech.com/blog/best-riads-in-marrakech/",
     languages: {

@@ -14,7 +14,7 @@ export async function generateMetadata({ params }) {
   const { pageNumber } = await params;
   const page = Number(pageNumber);
   const totalPages = Math.ceil(gallery.length / IMAGES_PER_PAGE);
-  const canonicalUrl = `https://purehousemarrakech.com/es/galería/page/${page}/`;
+  const canonicalUrl = `https://purehousemarrakech.com/es/galeria/page/${page}/`;
 
   return {
     title: {
