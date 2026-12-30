@@ -26,18 +26,41 @@ const Hero = () => {
 
       {/* Hero Content */}
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20">
+        <nav aria-label="Breadcrumb" className="mb-5">
+          <ol className="flex items-center justify-center gap-2 text-xs uppercase tracking-[0.2em] text-stone-200/90">
+            <li>
+              <Link href="/" className="hover:text-white underline-offset-4 hover:underline">
+                Home
+              </Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li className="text-white font-medium" aria-current="page">
+              Adults Only (18+)
+            </li>
+          </ol>
+        </nav>
         <h1 className="text-4xl md:text-6xl font-serif text-white mb-6 drop-shadow-lg">
-          Adults-Only Riad in Marrakech for Romantic Couples Getaways
+          Adults-Only Riad in Marrakech for Couples &amp; Honeymoons
         </h1>
-        <p className="text-lg md:text-xl text-stone-100 font-light tracking-wide mb-10 drop-shadow-md">
-          Uninterrupted peace and romance in the heart of the Medina.
+        <p className="text-base md:text-xl text-stone-100 font-light tracking-wide mb-10 drop-shadow-md max-w-2xl mx-auto">
+          Strictly 18+ child-free sanctuary in the Medina — 5 minutes from Jemaa el-Fna, with direct rates from €230/night including daily breakfast.
         </p>
-        <Link
-          href="https://pure-house-marrakech.hotelrunner.com/bv3/search"
-          className="bg-white text-stone-900 px-4 py-3 uppercase tracking-[0.2em] text-sm hover:bg-stone-100 transition duration-300"
-        >
-          Check Availability
-        </Link>
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <Link
+            href="https://pure-house-marrakech.hotelrunner.com/bv3/search"
+            target="_blank"
+            rel="noopener"
+            className="bg-white text-stone-900 px-6 py-3 uppercase tracking-[0.2em] text-xs md:text-sm hover:bg-stone-100 transition duration-300"
+          >
+            Check Availability
+          </Link>
+          <Link
+            href="/suites/"
+            className="border border-white/80 text-white px-6 py-3 uppercase tracking-[0.2em] text-xs md:text-sm hover:bg-white/15 transition duration-300"
+          >
+            Explore Suites
+          </Link>
+        </div>
       </div>
     </section>
   );

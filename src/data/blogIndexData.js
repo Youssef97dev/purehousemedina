@@ -102,7 +102,7 @@ export const blogIndexData = {
       },
       {
         id: "new-year-marrakech",
-        title: "New Year's Eve in Marrakech 2026/2027: A Romantic Escape in a Medina Riad",
+        title: "New Year's Eve in Marrakech 2027/2028: A Romantic Escape in a Medina Riad",
         excerpt:
           "Trade cold European winters for gentle golden sunshine, tranquil courtyards, and candlelit rooftop evenings at Pure House Marrakech. Your complete guide to an intimate festive celebration.",
         slug: "/blog/new-year-in-marrakech/",
@@ -110,8 +110,9 @@ export const blogIndexData = {
         categorySlug: "romance-escapes",
         lang: "en",
         langBadge: "EN",
-        date: "October 2026",
+        date: "December 2026",
         dateIso: "2026-10-16",
+        modifiedIso: "2026-12-30",
         readTime: "8 min read",
         image: "/images/pure-house-marrakech-riad-medina.webp",
         imageAlt:
@@ -261,7 +262,7 @@ export const blogIndexData = {
       },
       {
         id: "new-year-marrakech-fr",
-        title: "Nouvel An à Marrakech 2026/2027 : une escapade romantique dans un riad",
+        title: "Nouvel An à Marrakech 2027/2028 : une escapade romantique dans un riad",
         excerpt:
           "Échangez l’hiver froid d’Europe contre une douce lumière dorée, le calme d’un patio verdoyant et des dîners aux chandelles sur le rooftop de Pure House Marrakech pour célébrer le Nouvel An.",
         slug: "/fr/blog/nouvel-an-a-marrakech/",
@@ -269,8 +270,9 @@ export const blogIndexData = {
         categorySlug: "romance-evasion",
         lang: "fr",
         langBadge: "FR",
-        date: "Octobre 2026",
+        date: "Décembre 2026",
         dateIso: "2026-10-16",
+        modifiedIso: "2026-12-30",
         readTime: "8 min de lecture",
         image: "/images/pure-house-marrakech-riad-medina.webp",
         imageAlt:
@@ -395,7 +397,7 @@ export const blogIndexData = {
       },
       {
         id: "new-year-marrakech-es",
-        title: "Fin de Año en Marrakech 2026/2027: una escapada romántica en un riad",
+        title: "Fin de Año en Marrakech 2027/2028: una escapada romántica en un riad",
         excerpt:
           "Cambie el frío invierno europeo por una cálida luz dorada, patios tranquilos y veladas a la luz de las velas en la azotea de Pure House Marrakech para recibir el nuevo año.",
         slug: "/es/blog/fin-de-ano-en-marrakech/",
@@ -403,8 +405,9 @@ export const blogIndexData = {
         categorySlug: "romance-escapadas",
         lang: "es",
         langBadge: "ES",
-        date: "Octubre 2026",
+        date: "Diciembre 2026",
         dateIso: "2026-10-16",
+        modifiedIso: "2026-12-30",
         readTime: "8 min de lectura",
         image: "/images/pure-house-marrakech-riad-medina.webp",
         imageAlt:

@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Intro from "./components/Intro";
@@ -126,6 +127,23 @@ const page = () => {
         benefits={benefits}
       />
       <Ameneties />
+      <section className="border-t border-riad_secondary/25 bg-[#F9F8F6] px-6 py-8">
+        <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-light text-riad_primary">
+          <span className="uppercase tracking-[0.2em] text-riad_secondary">Explore more:</span>
+          <Link href="/adults-only/" className="underline underline-offset-4 hover:text-riad_secondary transition-colors">
+            Adults-Only &amp; Honeymoon Retreat (18+)
+          </Link>
+          <Link href="/suites/" className="underline underline-offset-4 hover:text-riad_secondary transition-colors">
+            Luxury Honeymoon Suites
+          </Link>
+          <Link href="/standard/" className="underline underline-offset-4 hover:text-riad_secondary transition-colors">
+            Standard Patio Rooms
+          </Link>
+          <Link href="/blog/where-to-stay-in-marrakech-medina/" className="underline underline-offset-4 hover:text-riad_secondary transition-colors">
+            Marrakech Medina Guide
+          </Link>
+        </div>
+      </section>
       <Footer en_path="/deluxe/" path="/fr/deluxe/" second_path="/es/deluxe/" />
     </div>
   );

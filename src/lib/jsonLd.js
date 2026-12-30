@@ -483,7 +483,7 @@ export function getBlogIndexJsonLd(locale = "en") {
     image: `${baseUrl}${post.image}`,
     inLanguage: post.lang,
     datePublished: post.dateIso,
-    dateModified: post.dateIso,
+    dateModified: post.modifiedIso || post.dateIso,
     author: {
       "@type": "Person",
       name: "Sara",

@@ -48,12 +48,12 @@ const About = () => {
                 >
                   Suites
                 </Link>
-                , or explore our{" "}
+                , or discover our{" "}
                 <Link
                   href="/adults-only/"
                   className="underline hover:text-riad_secondary transition-colors"
                 >
-                  adults-only experience
+                  adults-only riad for couples &amp; honeymoons
                 </Link>{" "}
                 and{" "}
                 <Link

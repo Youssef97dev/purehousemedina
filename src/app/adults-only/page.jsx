@@ -35,9 +35,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Best Adults-Only Luxury Riad in Marrakech Medina | Pure House",
+    title: "Adults-Only Riad in Marrakech for Couples & Honeymoons | Pure House",
     description:
-      "Escape to Pure House Marrakech, an exclusive adults-only luxury riad in the Medina. Book your romantic couples retreat featuring peaceful pools and boutique suites.",
+      "Strictly 18+ child-free sanctuary in the Marrakech Medina. Quiet courtyard plunge pool, candlelit rooftop dinners, private hammam & boutique suites designed for couples.",
     images: [
       "https://purehousemarrakech.com/images/traditional-moroccan-riad-experience.webp",
     ],

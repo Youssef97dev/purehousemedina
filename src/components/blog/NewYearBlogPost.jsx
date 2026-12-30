@@ -20,9 +20,60 @@ import FooterFR from "@/app/fr/components/Footer";
 import FooterES from "@/app/es/components/Footer";
 
 const ROOM_LINKS_BY_LOCALE = {
-  en: { label: "Accommodations:", suites: "/suites/", deluxe: "/deluxe/", standard: "/standard/" },
-  fr: { label: "Hébergements :", suites: "/fr/suites/", deluxe: "/fr/deluxe/", standard: "/fr/standard/" },
-  es: { label: "Habitaciones:", suites: "/es/suites/", deluxe: "/es/deluxe/", standard: "/es/estandar/" },
+  en: {
+    label: "Explore Pure House:",
+    suites: "/suites/",
+    deluxe: "/deluxe/",
+    standard: "/standard/",
+    adultsOnly: "/adults-only/",
+    adultsOnlyLabel: "Adults-Only (18+)",
+    sidebarTagline: "Adults-only tranquility in Marrakech Medina · Steps from Jemaa el-Fna",
+    eyebrowWhy: "Winter Sun & Culture",
+    eyebrowMedina: "The Medina on New Year's Eve",
+    eyebrowRetreat: "An Exclusive Retreat",
+    eyebrowLandmarks: "Walkable Medina Highlights",
+    eyebrowRooms: "Adults-Only Accommodations",
+    eyebrowTips: "Medina Travel Essentials",
+    eyebrowFaq: "Answers to Common Queries",
+    explorePrefix: "Explore",
+    verifiedStay: "Verified Stay",
+  },
+  fr: {
+    label: "Explorer Pure House :",
+    suites: "/fr/suites/",
+    deluxe: "/fr/deluxe/",
+    standard: "/fr/standard/",
+    adultsOnly: "/fr/adults-only/",
+    adultsOnlyLabel: "Adults-Only (18+)",
+    sidebarTagline: "Sérénité réservée aux adultes en Médina · À 5 min de Jemaa el-Fna",
+    eyebrowWhy: "Soleil d'Hiver & Culture",
+    eyebrowMedina: "La Médina le soir du Réveillon",
+    eyebrowRetreat: "Une Retraite Exclusive",
+    eyebrowLandmarks: "Trésors de la Médina à pied",
+    eyebrowRooms: "Hébergements Adults-Only",
+    eyebrowTips: "Conseils pratiques en Médina",
+    eyebrowFaq: "Réponses à vos questions",
+    explorePrefix: "Découvrir",
+    verifiedStay: "Séjour vérifié",
+  },
+  es: {
+    label: "Explorar Pure House:",
+    suites: "/es/suites/",
+    deluxe: "/es/deluxe/",
+    standard: "/es/estandar/",
+    adultsOnly: "/es/solo-adultos/",
+    adultsOnlyLabel: "Solo Adultos (+18)",
+    sidebarTagline: "Tranquilidad solo adultos en la Medina · A 5 min de Jemaa el-Fna",
+    eyebrowWhy: "Sol de Invierno y Cultura",
+    eyebrowMedina: "La Medina en Nochevieja",
+    eyebrowRetreat: "Un Refugio Exclusivo",
+    eyebrowLandmarks: "Monumentos de la Medina a pie",
+    eyebrowRooms: "Alojamientos Solo Adultos",
+    eyebrowTips: "Consejos prácticos en la Medina",
+    eyebrowFaq: "Respuestas frecuentes",
+    explorePrefix: "Explorar",
+    verifiedStay: "Estancia verificada",
+  },
 };
 
 // Real Google Review Stars Component
@@ -212,8 +263,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
 
               <div className="hidden lg:block mt-8 pt-6 border-t border-riad_secondary/25">
                 <p className="text-xs text-riad_secondary italic mb-4 leading-relaxed">
-                  Adults-only tranquility in Marrakech Medina · Steps from Jemaa
-                  el-Fna
+                  {roomLinks.sidebarTagline}
                 </p>
                 <Link
                   href="https://pure-house-marrakech.hotelrunner.com/bv3/search"
@@ -229,6 +279,33 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
 
           {/* Article Body */}
           <article className="lg:col-span-8 order-1 lg:order-2 space-y-16">
+            {/* SEASONAL BRIDGE CALLOUT (Winter & Spring 2027) */}
+            {data.seasonalCallout && (
+              <section className="bg-[#edeae6] border-l-4 border-riad_primary rounded-r-lg p-6 md:p-7 space-y-4">
+                <span className="text-[11px] uppercase tracking-[0.22em] text-riad_secondary font-medium block">
+                  {data.seasonalCallout.badge}
+                </span>
+                <h2 className="text-lg sm:text-xl font-serif font-light text-riad_primary">
+                  {data.seasonalCallout.title}
+                </h2>
+                <p className="text-xs sm:text-sm font-light text-riad_primary/90 leading-relaxed">
+                  {data.seasonalCallout.text}
+                </p>
+                <div className="flex flex-wrap gap-x-5 gap-y-2 pt-1 text-xs font-medium text-riad_primary">
+                  {data.seasonalCallout.links.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:text-riad_secondary transition-colors"
+                    >
+                      <span>{item.label}</span>
+                      <FaArrowRight size={9} />
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* INTRO SECTION */}
             <section className="space-y-6 text-[15px] md:text-[16px] leading-[1.8] font-light text-riad_primary/95 border-b border-riad_secondary/25 pb-12">
               <p className="first-letter:text-5xl first-letter:font-serif first-letter:font-light first-letter:float-left first-letter:mr-3 first-letter:text-riad_primary leading-relaxed">
@@ -245,7 +322,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  Winter Sun & Culture
+                  {roomLinks.eyebrowWhy}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.whyMarrakech.h2}
@@ -277,7 +354,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  The Medina on New Year&apos;s Eve
+                  {roomLinks.eyebrowMedina}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.medinaAtmosphere.h2}
@@ -309,7 +386,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  An Exclusive Retreat
+                  {roomLinks.eyebrowRetreat}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.romanticPlan.h2}
@@ -359,7 +436,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                     {data.testimonial.author}
                   </span>
                   <span className="text-riad_secondary">
-                    {data.testimonial.source} · Verified Stay
+                    {data.testimonial.source} · {roomLinks.verifiedStay}
                   </span>
                 </div>
               </div>
@@ -372,7 +449,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  Walkable Medina Highlights
+                  {roomLinks.eyebrowLandmarks}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.nearbyPlaces.h2}
@@ -410,7 +487,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             <section className="space-y-8 border-t border-riad_secondary/25 pt-14">
               <div className="space-y-3 text-center sm:text-left">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  Adults-Only Accommodations
+                  {roomLinks.eyebrowRooms}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.roomsShowcase.title}
@@ -449,7 +526,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                         href={room.url}
                         className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.15em] font-medium text-riad_primary hover:text-riad_secondary transition-colors pt-2 border-t border-riad_secondary/20"
                       >
-                        <span>Explore {room.title}</span>
+                        <span>{roomLinks.explorePrefix} {room.title}</span>
                         <FaArrowRight size={10} />
                       </Link>
                     </div>
@@ -465,7 +542,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  Medina Travel Essentials
+                  {roomLinks.eyebrowTips}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.practicalTips.h2}
@@ -501,7 +578,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             >
               <div className="space-y-3">
                 <span className="text-xs uppercase tracking-[0.25em] text-riad_secondary font-medium">
-                  Answers to Common Queries
+                  {roomLinks.eyebrowFaq}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-serif font-light text-riad_primary leading-tight">
                   {data.faq.h2}
@@ -586,6 +663,12 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                   className="hover:text-white underline underline-offset-4 transition-colors"
                 >
                   {data.finalCta.standardLink}
+                </Link>
+                <Link
+                  href={roomLinks.adultsOnly}
+                  className="hover:text-white underline underline-offset-4 transition-colors"
+                >
+                  {roomLinks.adultsOnlyLabel}
                 </Link>
               </div>
             </section>

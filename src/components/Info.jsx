@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const Info = () => {
   return (
@@ -17,15 +18,26 @@ const Info = () => {
               Ideally situated just <strong>near Jemaa el-Fna</strong> (500 meters),{" "}
               <strong>Pure House Marrakech</strong> offers the rare luxury of
               immediate access to the vibrant Medina while remaining a peaceful,{" "}
-              <strong>adults-only haven</strong>.
+              <Link
+                href="/adults-only/"
+                className="underline underline-offset-4 hover:text-riad_secondary transition-colors font-normal"
+              >
+                adults-only haven (18+)
+              </Link>
+              .
             </p>
             <p>
               After exploring the nearby <strong>Koutoubia Mosque</strong> or{" "}
               <strong>Bahia Palace</strong> (both less than 1 km away), retreat to
               the serenity of our patio. Cool off in the pool, relax on the terrace
               with a drink from the bar, or unwind in your{" "}
-              <strong>air-conditioned suite</strong> featuring traditional tadelakt
-              bathrooms and premium amenities.
+              <Link
+                href="/suites/"
+                className="underline underline-offset-4 hover:text-riad_secondary transition-colors font-normal"
+              >
+                air-conditioned suite
+              </Link>{" "}
+              featuring traditional tadelakt bathrooms and premium amenities.
             </p>
             <p>
               Start your day with a fresh,{" "}

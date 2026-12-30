@@ -18,18 +18,18 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "New Year's Eve in Marrakech 2026/2027: Couples Riad Guide | Pure House",
+    metaTitle: "New Year's Eve in Marrakech 2027/2028: Couples Riad Guide | Pure House",
     metaDescription:
-      "Plan a serene New Year's Eve in Marrakech for couples: December weather, Medina atmosphere, rooftop dining, private hammam & adults-only riad booking tips.",
+      "Plan a serene New Year's Eve 2027/2028 in Marrakech for couples: December weather, Medina atmosphere, rooftop dining, private hammam & adults-only riad booking tips.",
     targetKeywords: [
       "new year's eve Marrakech",
       "Marrakech new year for couples",
       "where to stay Marrakech new year",
     ],
     readingTime: "8 min read",
-    updatedDate: "October 2026",
+    updatedDate: "December 2026",
     publishDate: "2026-10-16",
-    modifiedDate: "2026-10-16",
+    modifiedDate: "2026-12-30",
     breadcrumbs: [
       { name: "Home", url: "https://purehousemarrakech.com/" },
       {
@@ -37,13 +37,13 @@ export const newYearBlogData = {
         url: "https://purehousemarrakech.com/blog/",
       },
       {
-        name: "New Year in Marrakech 2026/2027",
+        name: "New Year in Marrakech 2027/2028",
         url: "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
       },
     ],
 
     // Hero Section
-    h1: "New Year's Eve in Marrakech 2026/2027: A Romantic Escape in a Medina Riad",
+    h1: "New Year's Eve in Marrakech 2027/2028: A Romantic Escape in a Medina Riad",
     heroSubtitle:
       "Trade cold European winters for gentle golden sunshine, tranquil courtyards, and candlelit rooftop evenings at Pure House Marrakech.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
@@ -51,10 +51,31 @@ export const newYearBlogData = {
       "Pure House Marrakech serene central courtyard and pool bathed in warm natural light",
     ctaCheckAvailability: "Check Availability",
 
+    // Seasonal Bridge Callout (Winter & Spring 2027 visitors)
+    seasonalCallout: {
+      badge: "Visiting Earlier in 2027?",
+      title: "Planning a Winter or Spring 2027 Escape to Marrakech?",
+      text: "Marrakech enjoys mild, sun-filled days from January through April. While New Year's Eve 2027/2028 reservations open early, you can explore our updated 2027 Medina neighborhood guide and 18+ adults-only sanctuary for upcoming Winter & Spring dates.",
+      links: [
+        {
+          label: "Where to Stay in Marrakech Medina (2027 Guide)",
+          href: "/blog/where-to-stay-in-marrakech-medina/",
+        },
+        {
+          label: "Explore our Adults-Only Retreat (18+)",
+          href: "/adults-only/",
+        },
+        {
+          label: "View Suites & Direct Rates",
+          href: "/suites/",
+        },
+      ],
+    },
+
     // Table of Contents
     tocTitle: "In this guide",
     toc: [
-      { id: "why-marrakech", title: "Why Marrakech for New Year 2026/2027" },
+      { id: "why-marrakech", title: "Why Marrakech for New Year 2027/2028" },
       {
         id: "medina-atmosphere",
         title: "The Medina & Jemaa el-Fna on New Year's Eve",
@@ -77,7 +98,7 @@ export const newYearBlogData = {
 
     // Intro Section (first 100 words include primary keywords + promise)
     introParagraphs: [
-      "Planning a celebration for new year's eve Marrakech 2026/2027 promises an intimate alternative to overcrowded European winter capitals. Instead of freezing weather, crowded squares, and overpriced metropolitan party venues, Marrakech offers mild sunny days, cool evenings, and the timeless poetry of an ancient imperial city. For discerning travelers seeking Marrakech new year for couples, the secret lies in choosing a serene adults-only sanctuary where the vibrant tempo of the Medina fades into birdsong, whispering palm fronds, and the gentle trickle of courtyard water.",
+      "Planning a celebration for New Year's Eve in Marrakech 2027/2028 promises an intimate alternative to overcrowded European winter capitals. Instead of freezing weather, crowded squares, and overpriced metropolitan party venues, Marrakech offers mild sunny days, cool evenings, and the timeless poetry of an ancient imperial city. For discerning travelers seeking Marrakech new year for couples, the secret lies in choosing a serene adults-only sanctuary where the vibrant tempo of the Medina fades into birdsong, whispering palm fronds, and the gentle trickle of courtyard water.",
       "At Pure House Marrakech, situated quietly at 16 Derb Abou El Fdail in the heart of the Medina, slow living is an art form. Here, steps from the legendary excitement of Jemaa el-Fna, you step through heavy carved wooden doors into an oasis of understated luxury. With an intimate courtyard swimming pool, traditional private hammam, sun-warmed rooftop terrace, and tadelakt suites, Pure House provides the quintessential Medina experience for couples who value privacy, calm, and genuine Moroccan hospitality.",
       "If you are deciding where to stay Marrakech new year, understanding the unique balance between the festive energy of the souks and the sacred quietude of a private riad is essential. This guide reveals how to craft an unforgettable, romantic end-of-year retreat in Marrakech, navigating the holiday season with elegance and ease.",
     ],
@@ -85,14 +106,14 @@ export const newYearBlogData = {
     // H2 Why Marrakech for New Year
     whyMarrakech: {
       id: "why-marrakech",
-      h2: "Why Marrakech is the Ultimate Destination for New Year 2026/2027",
+      h2: "Why Marrakech is the Ultimate Destination for New Year 2027/2028",
       image: "/images/best-riads-marrakech-medina.webp",
       imageAlt:
         "Peaceful sun-drenched rooftop terrace overlooking Marrakech Medina skyline",
       paragraphs: [
         "While northern latitudes endure dark afternoons and biting frosts, Marrakech welcomes late December and early January with clear azure skies, soft golden sunlight, and crisp, invigorating air. The winter climate is famously comfortable: daytime brings pleasant warmth perfect for exploring open-air gardens, historic palaces, and labyrinthine souks, while nightfall introduces a cool, refreshing stillness that invites warm woolen djellabas, cozy fireplace lounges, and restorative hot tea.",
         "Beyond the welcoming weather, Marrakech offers a cultural richness that transforms the holiday period. The city does not overwhelm visitors with commercialized winter festivals. Instead, it invites couples into an atmospheric realm where centuries-old traditions meet modern culinary creativity. You can spend sunny mornings meandering through ancient palace courtyards, quiet afternoons indulging in warm eucalyptus steam rituals, and evenings admiring the snow-dusted High Atlas mountain peaks in the far distance from a scenic rooftop terrace.",
-        "For couples, this combination of mild winter sun, vibrant art, and tranquil seclusion makes Marrakech one of the most romantic destinations in the world to welcome 2027. The key to enjoying this magical season is securing a private haven where you can immerse yourself in the city's wonders without sacrificing peace and personal space.",
+        "For couples, this combination of mild winter sun, vibrant art, and tranquil seclusion makes Marrakech one of the most romantic destinations in the world to welcome 2028. The key to enjoying this magical season is securing a private haven where you can immerse yourself in the city's wonders without sacrificing peace and personal space.",
       ],
     },
 
@@ -124,7 +145,7 @@ export const newYearBlogData = {
         "Your December 31st begins with an unhurried morning. Wake up naturally in your air-conditioned suite, where plush bedding and understated tadelakt design foster absolute calm. Step down into the central courtyard, where sunlight dances across the emerald swimming pool, or head up to the rooftop terrace for breakfast. Our team serves a generous, freshly prepared vegetarian continental breakfast featuring fresh-squeezed citrus juice, artisanal Moroccan breads, local preserves, and fragrant coffee or traditional mint tea.",
         "In the afternoon, prepare your body and mind for the new year with a private session in our traditional hammam. Enveloped in warm marble and purifying steam, enjoy an authentic black soap exfoliation performed with artisanal care, followed by nourishing organic argan oil treatments. This time-honored Moroccan ritual melts away travel fatigue, leaving your skin luminous and your spirit refreshed.",
         "As twilight descends and the Medina minarets silhouette against violet skies, take a seat on our panoramic rooftop terrace. Pure House offers Moroccan and Mediterranean dining crafted with produce selected daily from the local markets. Savor an intimate candlelit dinner under the desert stars, accompanied by fine wine or a bespoke cocktail from the riad bar. There are no rowdy parties or loud sound systems here—only quiet conversation, soft music, flickering candlelight, and the subtle warmth of Moroccan hospitality.",
-        "On January 1st, greet the first morning of 2027 at your own leisurely pace. Enjoy a slow morning lounging beside the courtyard pool, sip freshly poured mint tea beneath orange trees, and soak in the soothing Moroccan winter sun.",
+        "On January 1st, greet the first morning of the new year at your own leisurely pace. Enjoy a slow morning lounging beside the courtyard pool, sip freshly poured mint tea beneath orange trees, and soak in the soothing Moroccan winter sun.",
       ],
       // Note in code for Sara
       saraComment:
@@ -179,7 +200,7 @@ export const newYearBlogData = {
       items: [
         {
           title: "Standard Rooms",
-          url: "/standard",
+          url: "/standard/",
           description:
             "Cozy, beautifully appointed rooms ideal for solo travelers or couples seeking minimalist elegance and peaceful rest.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
@@ -188,7 +209,7 @@ export const newYearBlogData = {
         },
         {
           title: "Deluxe Rooms",
-          url: "/deluxe",
+          url: "/deluxe/",
           description:
             "Spacious quarters blending traditional plasterwork with contemporary comforts, featuring comfortable king beds and refined tadelakt finishes.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
@@ -197,7 +218,7 @@ export const newYearBlogData = {
         },
         {
           title: "Suites",
-          url: "/suites",
+          url: "/suites/",
           description:
             "Our premier accommodations offering generous living spaces, romantic ambiance, luxury bath amenities, and elevated privacy.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
@@ -313,18 +334,18 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "Nouvel An à Marrakech 2026/2027 : Guide Riad Romantique | Pure House",
+    metaTitle: "Nouvel An à Marrakech 2027/2028 : Guide Riad Romantique | Pure House",
     metaDescription:
-      "Vivez le Nouvel An à Marrakech 2026/2027 en amoureux. Pure House, riad de luxe adults-only en Médina : piscine de patio, hammam traditionnel et toit-terrasse.",
+      "Préparez votre Nouvel An à Marrakech 2027/2028 en amoureux. Pure House, riad de luxe adults-only en Médina : piscine de patio, hammam traditionnel et toit-terrasse.",
     targetKeywords: [
       "nouvel an à Marrakech",
       "réveillon à Marrakech en amoureux",
       "où dormir à Marrakech pour le nouvel an",
     ],
     readingTime: "8 min de lecture",
-    updatedDate: "Octobre 2026",
+    updatedDate: "Décembre 2026",
     publishDate: "2026-10-16",
-    modifiedDate: "2026-10-16",
+    modifiedDate: "2026-12-30",
     breadcrumbs: [
       { name: "Accueil", url: "https://purehousemarrakech.com/fr/" },
       {
@@ -332,19 +353,40 @@ export const newYearBlogData = {
         url: "https://purehousemarrakech.com/fr/blog/",
       },
       {
-        name: "Nouvel An à Marrakech 2026/2027",
+        name: "Nouvel An à Marrakech 2027/2028",
         url: "https://purehousemarrakech.com/fr/blog/nouvel-an-a-marrakech/",
       },
     ],
 
     // Hero Section
-    h1: "Nouvel An à Marrakech 2026/2027 : une escapade romantique dans un riad de la Médina",
+    h1: "Nouvel An à Marrakech 2027/2028 : une escapade romantique dans un riad de la Médina",
     heroSubtitle:
       "Échangez la grisaille hivernale européenne contre la douce lumière dorée du Maroc, un patio paisible et un dîner aux chandelles sur notre toit-terrasse.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
     heroImageAlt:
       "Patio central et bassin de baignade de Pure House Marrakech baignés de lumière douce",
     ctaCheckAvailability: "Vérifier les disponibilités",
+
+    // Seasonal Bridge Callout (Winter & Spring 2027 visitors)
+    seasonalCallout: {
+      badge: "Voyage prévu plus tôt en 2027 ?",
+      title: "Vous préparez une escapade cet hiver ou au printemps 2027 à Marrakech ?",
+      text: "De janvier à avril, Marrakech offre un soleil doux idéal pour un séjour en couple. En parallèle de la préparation du réveillon 2027/2028, consultez notre guide 2027 de la Médina et découvrez notre sanctuaire réservé aux adultes (18+).",
+      links: [
+        {
+          label: "Où dormir dans la Médina de Marrakech (Guide 2027)",
+          href: "/fr/blog/ou-loger-medina-marrakech-choisir-riad/",
+        },
+        {
+          label: "Découvrir l'expérience Adults-Only (18+)",
+          href: "/fr/adults-only/",
+        },
+        {
+          label: "Voir nos Suites & tarifs directs",
+          href: "/fr/suites/",
+        },
+      ],
+    },
 
     // Table of Contents
     tocTitle: "Au sommaire de ce guide",
@@ -375,7 +417,7 @@ export const newYearBlogData = {
 
     // Intro Section (first 100 words include primary keywords + promise)
     introParagraphs: [
-      "Célébrer le nouvel an à Marrakech 2026/2027 représente une parenthèse enchantée loin du tumulte et du froid mordant des capitales européennes. Tandis que l’Europe greffote sous la pluie et le gel, la ville ocre vous accueille avec des journées douces et ensoleillées, des soirées fraîches et le charme intemporel de sa Médina historique. Pour les voyageurs recherchant un réveillon à Marrakech en amoureux, le secret réside dans le choix d'un havre réservé exclusivement aux adultes, où l’effervescence des souks s’estompe au profit du murmure apaisant d’une fontaine et du parfum des fleurs d’oranger.",
+      "Célébrer le nouvel an à Marrakech 2027/2028 représente une parenthèse enchantée loin du tumulte et du froid mordant des capitales européennes. Tandis que l’Europe grelotte sous la pluie et le gel, la ville ocre vous accueille avec des journées douces et ensoleillées, des soirées fraîches et le charme intemporel de sa Médina historique. Pour les voyageurs recherchant un réveillon à Marrakech en amoureux, le secret réside dans le choix d'un havre réservé exclusivement aux adultes, où l’effervescence des souks s’estompe au profit du murmure apaisant d’une fontaine et du parfum des fleurs d’oranger.",
       "Au cœur de cette magie se trouve Pure House Marrakech, une maison de charme nichée au 16 Derb Abou El Fdail. À quelques pas seulement de la célèbre place Jemaa el-Fna, vous franchissez une lourde porte en cèdre sculpté pour découvrir une retraite intimiste au luxe discret. Doté d'un bassin de baignade dans le patio, d'un hammam traditionnel privé, d'un toit-terrasse panoramique et de suites spacieuses en tadelakt, notre riad sublime l’art de vivre marocain pour les couples épris de calme et d'authenticité.",
       "Si vous vous demandez où dormir à Marrakech pour le nouvel an, trouver le juste équilibre entre la fête extérieure et la quiétude intime d’un riad d'exception est essentiel. Ce guide vous dévoile comment orchestrer une fin d'année inoubliable, chaleureuse et raffinée au cœur du Maroc.",
     ],
@@ -383,14 +425,14 @@ export const newYearBlogData = {
     // H2 Why Marrakech for New Year
     whyMarrakech: {
       id: "why-marrakech",
-      h2: "Pourquoi Marrakech est la destination idéale pour le Nouvel An 2026/2027",
+      h2: "Pourquoi Marrakech est la destination idéale pour le Nouvel An 2027/2028",
       image: "/images/best-riads-marrakech-medina.webp",
       imageAlt:
         "Toit-terrasse ensoleillé de Pure House Marrakech avec vue sur les toits de la Médina",
       paragraphs: [
         "Alors que l’hiver s’installe durablement sur le continent européen, Marrakech bénéficie à la fin décembre d’une météo exceptionnellement clémente. Le soleil généreux réchauffe les après-midis, créant des conditions idylliques pour flâner à ciel ouvert dans les allées des palais historiques et les jardins verdoyants. À la tombée de la nuit, l’air se rafraîchit agréablement, invitant à se draper dans une étoffe chaude et à savourer un thé à la menthe fumant au coin d’un salon intimiste.",
         "Marrakech ne se contente pas d’offrir un climat privilégié : la ville fascine par son atmosphère sensorielle unique. Loin de la frénésie commerciale artificielle, elle propose une célébration empreinte d’élégance, de culture et de déconnexion. On y vient pour admirer les cimes enneigées du Haut Atlas se découpant à l’horizon depuis une terrasse ensoleillée, pour s’enivrer des senteurs d’épices et de bois de cèdre, et pour vivre des moments de complicité à deux.",
-        "Pour un couple, cette harmonie entre douceur climatique et raffinement oriental fait de Marrakech l’un des refuges les plus romantiques pour franchir le cap de l’année 2027. Choisir un riad préservé permet de vivre cette effervescence culturelle le jour tout en retrouvant un cocon de paix absolue dès le crépuscule.",
+        "Pour un couple, cette harmonie entre douceur climatique et raffinement oriental fait de Marrakech l’un des refuges les plus romantiques pour franchir le cap de l’année 2028. Choisir un riad préservé permet de vivre cette effervescence culturelle le jour tout en retrouvant un cocon de paix absolue dès le crépuscule.",
       ],
     },
 
@@ -423,7 +465,7 @@ export const newYearBlogData = {
         "Votre journée du 31 décembre débute dans la douceur de votre suite climatisée, où la pureté du tadelakt et la noblesse des matières créent une atmosphère reposante. Vous descendez dans le patio baigné d'une clarté matinale dorée, ou vous montez sur le toit-terrasse pour débuter la journée face au ciel bleu. Notre équipe attentionnée vous sert un petit-déjeuner continental végétarien complet : jus d'oranges pressées à la minute, crêpes marocaines tièdes, pains traditionnels, confitures locales et café fraîchement moulu.",
         "Dans l'après-midi, préparez votre corps et votre esprit à la nouvelle année grâce à une séance privative dans notre hammam traditionnel. Sous les voûtes de marbre tiède et les vapeurs d'eucalyptus, profitez du rituel ancestral du gommage au savon noir et de massages bienfaisants à l'huile d'argan bio. Un moment de pure renaissance qui dissipe toute fatigue pour vous faire rayonner le soir venu.",
         "Au crépuscule, lorsque le ciel se teinte d'ocre et de pourpre, prenez place sur notre toit-terrasse panoramique. Pure House propose une table d'hôtes marocaine et méditerranéenne mettant à l'honneur les produits frais du marché du jour. Savourez un dîner intime aux chandelles sous la voûte céleste, accompagné de vins choisis ou d'un cocktail préparé au bar du riad. Ici, pas de décibels agressifs : seul le murmure d'une conversation complice, la lueur des bougies et la douceur d'un service personnalisé.",
-        "Le 1er janvier 2027 se savoure avec lenteur. Réveillez-vous sans hâte, détendez-vous au bord du bassin du patio, savourez un thé à la menthe parfumé et goûtez à la quiétude bienfaisante du premier jour de l'année.",
+        "Le 1er janvier se savoure avec lenteur. Réveillez-vous sans hâte, détendez-vous au bord du bassin du patio, savourez un thé à la menthe parfumé et goûtez à la quiétude bienfaisante du premier jour de l'année.",
       ],
       saraComment:
         "// TODO: confirm NYE offer, minimum stay, special rates with Sara",
@@ -477,7 +519,7 @@ export const newYearBlogData = {
       items: [
         {
           title: "Chambres Standard",
-          url: "/standard",
+          url: "/fr/standard/",
           description:
             "Des cocons élégants et harmonieux, parfaits pour les couples en quête de quiétude et de sobriété raffinée.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
@@ -486,7 +528,7 @@ export const newYearBlogData = {
         },
         {
           title: "Chambres Deluxe",
-          url: "/deluxe",
+          url: "/fr/deluxe/",
           description:
             "Des volumes généreux alliant le charme de l'artisanat marocain, de grands lits king-size et de superbes salles de bains en tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
@@ -495,7 +537,7 @@ export const newYearBlogData = {
         },
         {
           title: "Suites",
-          url: "/suites",
+          url: "/fr/suites/",
           description:
             "Nos hébergements les plus prestigieux offrant un espace salon spacieux, un cadre romantique incomparable et une intimité totale.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
@@ -614,18 +656,18 @@ export const newYearBlogData = {
       es: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       "x-default": "https://purehousemarrakech.com/blog/new-year-in-marrakech/",
     },
-    metaTitle: "Fin de Año en Marrakech 2026/2027: Guía de Riad Romántico | Pure House",
+    metaTitle: "Fin de Año en Marrakech 2027/2028: Guía de Riad Romántico | Pure House",
     metaDescription:
-      "Celebra fin de año en Marrakech 2026/2027 en pareja. Pure House, riad de lujo solo adultos en la Medina con piscina, spa hammam y cenas a la luz de las velas.",
+      "Planifica tu fin de año en Marrakech 2027/2028 en pareja. Pure House, riad de lujo solo adultos en la Medina con piscina, spa hammam y cenas a la luz de las velas.",
     targetKeywords: [
       "fin de año en Marrakech",
       "Nochevieja en Marrakech",
       "dónde alojarse en Marrakech en fin de año",
     ],
     readingTime: "8 min de lectura",
-    updatedDate: "Octubre 2026",
+    updatedDate: "Diciembre 2026",
     publishDate: "2026-10-16",
-    modifiedDate: "2026-10-16",
+    modifiedDate: "2026-12-30",
     breadcrumbs: [
       { name: "Inicio", url: "https://purehousemarrakech.com/es/" },
       {
@@ -633,19 +675,40 @@ export const newYearBlogData = {
         url: "https://purehousemarrakech.com/es/blog/",
       },
       {
-        name: "Fin de año en Marrakech 2026/2027",
+        name: "Fin de año en Marrakech 2027/2028",
         url: "https://purehousemarrakech.com/es/blog/fin-de-ano-en-marrakech/",
       },
     ],
 
     // Hero Section
-    h1: "Fin de año en Marrakech 2026/2027: una escapada romántica en un riad de la Medina",
+    h1: "Fin de año en Marrakech 2027/2028: una escapada romántica en un riad de la Medina",
     heroSubtitle:
       "Cambia el invierno europeo por la suave luz del sol marroquí, la tranquilidad de un patio con piscina y una cena íntima en la azotea de Pure House Marrakech.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
     heroImageAlt:
       "Patio interior con piscina y diseño tradicional marroquí en Pure House Marrakech",
     ctaCheckAvailability: "Consultar disponibilidad",
+
+    // Seasonal Bridge Callout (Winter & Spring 2027 visitors)
+    seasonalCallout: {
+      badge: "¿Viajas antes en 2027?",
+      title: "¿Planeas una escapada en invierno o primavera de 2027 a Marrakech?",
+      text: "De enero a abril, Marrakech disfruta de un clima soleado y agradable ideal para parejas. Mientras planificas Nochevieja 2027/2028, explora nuestra guía 2027 de la Medina y nuestro refugio solo para adultos (+18).",
+      links: [
+        {
+          label: "Dónde alojarse en la Medina de Marrakech (Guía 2027)",
+          href: "/es/blog/donde-alojarse-medina-marrakech-elegir-riad/",
+        },
+        {
+          label: "Descubrir la experiencia Solo Adultos (+18)",
+          href: "/es/solo-adultos/",
+        },
+        {
+          label: "Ver Suites y tarifas directas",
+          href: "/es/suites/",
+        },
+      ],
+    },
 
     // Table of Contents
     tocTitle: "Índice de la guía",
@@ -676,7 +739,7 @@ export const newYearBlogData = {
 
     // Intro Section (first 100 words include primary keywords + promise)
     introParagraphs: [
-      "Celebrar el fin de año en Marrakech 2026/2027 ofrece una alternativa romántica y luminosa frente al gélido invierno europeo. Mientras el norte vive días grises y fríos, la ciudad imperial regala jornadas templadas y soleadas, tardes de brisa fresca y una cautivadora serenidad oriental. Para las parejas que buscan una Nochevieja en Marrakech inolvidable, el auténtico secreto reside en refugiarse en un riad boutique solo para adultos, donde la vitalidad de los zocos se transforma en el canto de las aves y el murmullo relajante del agua en el patio.",
+      "Celebrar el fin de año en Marrakech 2027/2028 ofrece una alternativa romántica y luminosa frente al gélido invierno europeo. Mientras el norte vive días grises y fríos, la ciudad imperial regala jornadas templadas y soleadas, tardes de brisa fresca y una cautivadora serenidad oriental. Para las parejas que buscan una Nochevieja en Marrakech inolvidable, el auténtico secreto reside en refugiarse en un riad boutique solo para adultos, donde la vitalidad de los zocos se transforma en el canto de las aves y el murmullo relajante del agua en el patio.",
       "En el corazón de este santuario se encuentra Pure House Marrakech, situado en el 16 Derb Abou El Fdail. A solo unos pasos de la mítica plaza Jemaa el-Fna, basta con cruzar nuestras puertas tradicionales para entrar en un remanso de paz y lujo sobrio. Con piscina en el patio central, hammam marroquí privado, terraza panorámica en la azotea y suites de tadelakt, nuestro alojamiento brinda el equilibrio perfecto de intimidad para quienes valoran la autenticidad y el trato cercano.",
       "Si estás planeando dónde alojarse en Marrakech en fin de año, combinar la vibrante energía cultural con la paz de una estancia sin ruidos ni niños es primordial. En esta guía te desvelamos cómo disfrutar de unas fiestas de fin de año mágicas, sofisticadas y verdaderamente reconfortantes en Marruecos.",
     ],
@@ -684,14 +747,14 @@ export const newYearBlogData = {
     // H2 Why Marrakech for New Year
     whyMarrakech: {
       id: "why-marrakech",
-      h2: "Por qué Marrakech es el destino perfecto para recibir el 2027",
+      h2: "Por qué Marrakech es el destino perfecto para recibir el 2028",
       image: "/images/best-riads-marrakech-medina.webp",
       imageAlt:
         "Terraza en la azotea de Pure House Marrakech con vistas panorámicas a la Medina",
       paragraphs: [
         "Mientras gran parte de Europa afronta temperaturas bajo cero y cielos nublados, Marrakech disfruta a finales de diciembre de un clima suave y luminoso. Durante el día, el sol calienta con delicadeza, ofreciendo temperaturas ideales para pasear sin abrigo por los patios palaciegos, mezquitas y callejones históricos. Al caer la noche, el ambiente se refresca de forma agradable, invitando a abrigarse con una suave prenda de lana y disfrutar de una taza de té a la menta junto a la tenue luz de las velas.",
         "La magia de Marrakech en fin de año reside además en su espíritu atemporal. Lejos de las aglomeraciones masivas y fiestas ruidosas de las grandes capitales, la ciudad roja invita a un deleite sosegado y sensorial. Es un momento único para contemplar las cumbres nevadas del Alto Atlas desde una terraza soleada, recorrer los mercados de especias y disfrutar de cenas elaboradas con productos frescos de temporada.",
-        "Para una pareja, esta atmósfera convierte a Marrakech en uno de los destinos más idílicos y memorables para dar la bienvenida al año 2027. La clave para aprovechar al máximo esta escapada es alojarse en un riad exclusivo que sirva de refugio sereno tras cada jornada de exploración.",
+        "Para una pareja, esta atmósfera convierte a Marrakech en uno de los destinos más idílicos y memorables para dar la bienvenida al año 2028. La clave para aprovechar al máximo esta escapada es alojarse en un riad exclusivo que sirva de refugio sereno tras cada jornada de exploración.",
       ],
     },
 
@@ -723,7 +786,7 @@ export const newYearBlogData = {
         "La mañana del 31 de diciembre comienza sin alarmas en tu suite climatizada, donde los acabados de tadelakt artesanal y las texturas naturales garantizan un descanso reparador. Puedes bajar al patio bañado por la luz del sol o subir a la azotea para desayunar. Nuestro equipo prepara un delicioso desayuno continental vegetariano con zumos de naranja recién exprimidos, panes y crepes marroquíes recién horneados, confituras caseras y café aromático.",
         "Por la tarde, desconecta por completo en nuestro hammam tradicional privado. Envuelto en vapor templado, disfrutarás de un ritual purificante con exfoliación de jabón negro y masajes con aceite de argán marroquí puro. Es la mejor forma de dejar atrás el estrés acumulado durante el año y renovar cuerpo y mente para la gran noche.",
         "Al caer el sol, toma asiento en nuestra terraza panorámica en la azotea. Pure House ofrece cenas de inspiración marroquí y mediterránea elaboradas con ingredientes seleccionados cada mañana en los mercados locales. Brinda bajo las estrellas en una cena íntima a la luz de las velas, acompañada de un buen vino o cóctel de nuestro bar. Aquí no hay música estruendosa ni prisas: solo buena compañía, el cielo despejado de Marrakech y un servicio cercano y multilingüe.",
-        "El 1 de enero de 2027 se disfruta con calma absoluta. Despiértate tarde, descansa junto a la piscina del patio, comparte un té a la menta y siente la tranquilidad del primer día del año en la Medina.",
+        "El 1 de enero se disfruta con calma absoluta. Despiértate tarde, descansa junto a la piscina del patio, comparte un té a la menta y siente la tranquilidad del primer día del año en la Medina.",
       ],
       saraComment:
         "// TODO: confirm NYE offer, minimum stay, special rates with Sara",
@@ -777,7 +840,7 @@ export const newYearBlogData = {
       items: [
         {
           title: "Habitaciones Estándar",
-          url: "/standard",
+          url: "/es/estandar/",
           description:
             "Habitaciones acogedoras y luminosas, perfectas para parejas que buscan descanso en un entorno de sobria elegancia.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
@@ -786,7 +849,7 @@ export const newYearBlogData = {
         },
         {
           title: "Habitaciones Deluxe",
-          url: "/deluxe",
+          url: "/es/deluxe/",
           description:
             "Amplios espacios que combinan detalles artesanales marroquíes, camas king-size y elegantes baños de tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
@@ -795,7 +858,7 @@ export const newYearBlogData = {
         },
         {
           title: "Suites",
-          url: "/suites",
+          url: "/es/suites/",
           description:
             "Nuestras opciones más exclusivas, con salón independiente, ambiente sumamente romántico y máxima privacidad.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",

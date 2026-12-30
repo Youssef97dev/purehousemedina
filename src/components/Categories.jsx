@@ -8,7 +8,7 @@ const categories = [
     subtitle: "Comfort and elegance made simple",
     image: "/images/best-places-to-stay-in-marrakech.webp",
     alt: "Standard Room featuring handcrafted Moroccan decor and plush queen bedding at Pure House Marrakech",
-    link: "/standard",
+    link: "/standard/",
     ariaLabel: "Discover our Standard Rooms at Pure House Marrakech",
   },
   {
@@ -16,7 +16,7 @@ const categories = [
     subtitle: "Indulge in refined comfort and modern luxury",
     image: "/images/hotels-in-marrakech.webp",
     alt: "Deluxe Room showcasing traditional tadelakt bathroom and spacious king bed in Marrakech Medina",
-    link: "/deluxe",
+    link: "/deluxe/",
     ariaLabel: "Discover our Deluxe Rooms at Pure House Marrakech",
   },
   {
@@ -24,7 +24,7 @@ const categories = [
     subtitle: "Where luxury meets unforgettable experiences",
     image: "/images/pure-house-marrakech-riad-medina.webp",
     alt: "Spacious luxury Suite with authentic Moroccan architecture and private sitting area",
-    link: "/suites",
+    link: "/suites/",
     ariaLabel: "Discover our Luxury Suites at Pure House Marrakech",
   },
 ];
