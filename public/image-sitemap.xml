@@ -302,4 +302,46 @@
       <image:loc>https://purehousemarrakech.com/images/riad-marrakech-medina-interior-lounge-table-chair.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://purehousemarrakech.com/blog/marrakech-winter-spring-guide/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-quiet-adults-only-riad-courtyard-pool-medina.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-riad-boutique-dining-room-winter-escape.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-sunny-rooftop-terrace-dining-winter-spring.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purehousemarrakech.com/blog/marrakech-3-day-itinerary-medina/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-medina-riad-courtyard-rooftop-terrace.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/koutoubia-mosque-marrakech-medina-souk-sunset-3-day-itinerary.jfif</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/mouassine-museum-art-gallery-marrakech-medina-3-day-itinerary.jfif</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://purehousemarrakech.com/blog/honeymoon-romantic-riads-marrakech/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-romantic-couples-suite-evening-lighting.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-luxury-honeymoon-suite-red-bedding-medina.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://purehousemarrakech.com/images/pure-house-marrakech-honeymoon-riad-rooftop-sun-loungers.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
