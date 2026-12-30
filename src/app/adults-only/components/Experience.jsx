@@ -252,16 +252,22 @@ const Experience = () => {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[12px] font-light text-riad_primary">
               <Link
+                href="/blog/honeymoon-romantic-riads-marrakech/"
+                className="underline underline-offset-4 hover:text-riad_secondary transition-colors"
+              >
+                Best Luxury Riads for Honeymoons (2027)
+              </Link>
+              <Link
+                href="/blog/marrakech-winter-spring-guide/"
+                className="underline underline-offset-4 hover:text-riad_secondary transition-colors"
+              >
+                Marrakech in Winter &amp; Spring (Jan–Apr 2027)
+              </Link>
+              <Link
                 href="/blog/where-to-stay-in-marrakech-medina/"
                 className="underline underline-offset-4 hover:text-riad_secondary transition-colors"
               >
-                Where to Stay in Marrakech Medina (2027 Guide)
-              </Link>
-              <Link
-                href="/blog/best-riads-in-marrakech/"
-                className="underline underline-offset-4 hover:text-riad_secondary transition-colors"
-              >
-                Luxury Riad vs. Traditional Hotel
+                Where to Stay in Marrakech Medina
               </Link>
               <Link
                 href="/gallery/"

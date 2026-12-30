@@ -104,7 +104,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
             fill
             priority
             sizes="100vw"
-            className="object-cover opacity-35 scale-105 transition-transform duration-1000 ease-out"
+            className={`object-cover ${data.heroImageClass || "object-center"} opacity-35 scale-105 transition-transform duration-1000 ease-out`}
           />
         </div>
 
@@ -322,7 +322,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                   alt={data.medinaVsNewTown.imageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 700px"
-                  className="object-cover"
+                  className={`object-cover ${data.medinaVsNewTown.imageClass || "object-center"}`}
                   loading="lazy"
                 />
               </div>
@@ -354,7 +354,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                   alt={data.medinaNeighborhoods.imageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 700px"
-                  className="object-cover"
+                  className={`object-cover ${data.medinaNeighborhoods.imageClass || "object-center"}`}
                   loading="lazy"
                 />
               </div>
@@ -388,7 +388,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                     alt={data.whatIsARiad.imageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, 350px"
-                    className="object-cover"
+                    className={`object-cover ${data.whatIsARiad.imageClass || "object-center"}`}
                     loading="lazy"
                   />
                 </div>
@@ -398,7 +398,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                     alt={data.whatIsARiad.secondaryImageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, 350px"
-                    className="object-cover"
+                    className={`object-cover ${data.whatIsARiad.secondaryImageClass || "object-center"}`}
                     loading="lazy"
                   />
                 </div>
@@ -465,7 +465,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                   alt={data.pureHouseSpotlight.imageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 700px"
-                  className="object-cover"
+                  className={`object-cover ${data.pureHouseSpotlight.imageClass || "object-center"}`}
                   loading="lazy"
                 />
               </div>
@@ -565,7 +565,7 @@ export default function WhereToStayBlogPost({ data, locale = "en" }) {
                         alt={room.imageAlt}
                         fill
                         sizes="(max-width: 768px) 100vw, 300px"
-                        className="object-cover"
+                        className={`object-cover ${room.imageClass || "object-center"}`}
                         loading="lazy"
                       />
                     </div>

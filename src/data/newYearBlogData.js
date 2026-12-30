@@ -47,6 +47,7 @@ export const newYearBlogData = {
     heroSubtitle:
       "Trade cold European winters for gentle golden sunshine, tranquil courtyards, and candlelit rooftop evenings at Pure House Marrakech.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Pure House Marrakech serene central courtyard and pool bathed in warm natural light",
     ctaCheckAvailability: "Check Availability",
@@ -58,8 +59,8 @@ export const newYearBlogData = {
       text: "Marrakech enjoys mild, sun-filled days from January through April. While New Year's Eve 2027/2028 reservations open early, you can explore our updated 2027 Medina neighborhood guide and 18+ adults-only sanctuary for upcoming Winter & Spring dates.",
       links: [
         {
-          label: "Where to Stay in Marrakech Medina (2027 Guide)",
-          href: "/blog/where-to-stay-in-marrakech-medina/",
+          label: "Marrakech in Winter & Spring (Jan–Apr 2027 Guide)",
+          href: "/blog/marrakech-winter-spring-guide/",
         },
         {
           label: "Explore our Adults-Only Retreat (18+)",
@@ -108,6 +109,7 @@ export const newYearBlogData = {
       id: "why-marrakech",
       h2: "Why Marrakech is the Ultimate Destination for New Year 2027/2028",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Peaceful sun-drenched rooftop terrace overlooking Marrakech Medina skyline",
       paragraphs: [
@@ -122,6 +124,7 @@ export const newYearBlogData = {
       id: "medina-atmosphere",
       h2: "The Medina and Jemaa el-Fna on New Year's Eve: Energy vs. Sanctuary",
       image: "/images/aerial-view-luxury-riad-marrakech-medina.webp",
+      imageClass: "object-center",
       imageAlt:
         "Traditional architectural symmetry and plunge pool within Pure House Marrakech",
       paragraphs: [
@@ -136,9 +139,11 @@ export const newYearBlogData = {
       id: "romantic-itinerary",
       h2: "A Romantic New Year Plan at Pure House Marrakech",
       image: "/images/riad-pure-house-marrakech-retreat-corridor-pool.webp",
+      imageClass: "object-center",
       imageAlt:
         "Retreat corridor at Riad Pure House Marrakech, leading to the pool",
       secondaryImage: "/images/riad-pure-house-marrakech-retreat-room.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt: "Peaceful retreat room at Riad Pure House Marrakech",
       paragraphs: [
         "To help you envision your holiday escape, here is how a perfectly paced New Year's Eve and New Year's Day unfolds within our adults-only boutique riad:",
@@ -204,6 +209,7 @@ export const newYearBlogData = {
           description:
             "Cozy, beautifully appointed rooms ideal for solo travelers or couples seeking minimalist elegance and peaceful rest.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Standard room interior at Pure House with traditional Moroccan craftsmanship",
         },
@@ -213,6 +219,7 @@ export const newYearBlogData = {
           description:
             "Spacious quarters blending traditional plasterwork with contemporary comforts, featuring comfortable king beds and refined tadelakt finishes.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Deluxe room with traditional Moroccan décor at Riad Pure House Marrakech",
         },
@@ -222,6 +229,7 @@ export const newYearBlogData = {
           description:
             "Our premier accommodations offering generous living spaces, romantic ambiance, luxury bath amenities, and elevated privacy.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt: "Elegant suite at Riad Pure House Marrakech in the Medina",
         },
       ],
@@ -363,6 +371,7 @@ export const newYearBlogData = {
     heroSubtitle:
       "Échangez la grisaille hivernale européenne contre la douce lumière dorée du Maroc, un patio paisible et un dîner aux chandelles sur notre toit-terrasse.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Patio central et bassin de baignade de Pure House Marrakech baignés de lumière douce",
     ctaCheckAvailability: "Vérifier les disponibilités",
@@ -374,8 +383,8 @@ export const newYearBlogData = {
       text: "De janvier à avril, Marrakech offre un soleil doux idéal pour un séjour en couple. En parallèle de la préparation du réveillon 2027/2028, consultez notre guide 2027 de la Médina et découvrez notre sanctuaire réservé aux adultes (18+).",
       links: [
         {
-          label: "Où dormir dans la Médina de Marrakech (Guide 2027)",
-          href: "/fr/blog/ou-loger-medina-marrakech-choisir-riad/",
+          label: "Guide Marrakech Hiver & Printemps (Jan–Avr 2027)",
+          href: "/fr/blog/marrakech-hiver-printemps-guide/",
         },
         {
           label: "Découvrir l'expérience Adults-Only (18+)",
@@ -427,6 +436,7 @@ export const newYearBlogData = {
       id: "why-marrakech",
       h2: "Pourquoi Marrakech est la destination idéale pour le Nouvel An 2027/2028",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Toit-terrasse ensoleillé de Pure House Marrakech avec vue sur les toits de la Médina",
       paragraphs: [
@@ -441,6 +451,7 @@ export const newYearBlogData = {
       id: "medina-atmosphere",
       h2: "La Médina et la place Jemaa el-Fna le soir du 31 décembre : fête et quiétude",
       image: "/images/aerial-view-luxury-riad-marrakech-medina.webp",
+      imageClass: "object-center",
       imageAlt:
         "Architecture traditionnelle marocaine et bassin du patio de Pure House",
       paragraphs: [
@@ -455,9 +466,11 @@ export const newYearBlogData = {
       id: "romantic-itinerary",
       h2: "Votre programme romantique pour le Nouvel An à Pure House Marrakech",
       image: "/images/riad-pure-house-marrakech-retreat-corridor-pool.webp",
+      imageClass: "object-center",
       imageAlt:
         "Couloir Retreat du Riad Pure House Marrakech, donnant sur la piscine",
       secondaryImage: "/images/riad-pure-house-marrakech-retreat-room.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt:
         "Chambre Retreat paisible au Riad Pure House Marrakech",
       paragraphs: [
@@ -523,6 +536,7 @@ export const newYearBlogData = {
           description:
             "Des cocons élégants et harmonieux, parfaits pour les couples en quête de quiétude et de sobriété raffinée.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Intérieur élégant d'une chambre standard à Pure House Marrakech",
         },
@@ -532,6 +546,7 @@ export const newYearBlogData = {
           description:
             "Des volumes généreux alliant le charme de l'artisanat marocain, de grands lits king-size et de superbes salles de bains en tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Chambre deluxe au décor marocain traditionnel, Riad Pure House Marrakech",
         },
@@ -541,6 +556,7 @@ export const newYearBlogData = {
           description:
             "Nos hébergements les plus prestigieux offrant un espace salon spacieux, un cadre romantique incomparable et une intimité totale.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Suite élégante au Riad Pure House Marrakech, dans la Médina",
         },
@@ -685,6 +701,7 @@ export const newYearBlogData = {
     heroSubtitle:
       "Cambia el invierno europeo por la suave luz del sol marroquí, la tranquilidad de un patio con piscina y una cena íntima en la azotea de Pure House Marrakech.",
     heroImage: "/images/pure-house-marrakech-riad-medina.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Patio interior con piscina y diseño tradicional marroquí en Pure House Marrakech",
     ctaCheckAvailability: "Consultar disponibilidad",
@@ -696,8 +713,8 @@ export const newYearBlogData = {
       text: "De enero a abril, Marrakech disfruta de un clima soleado y agradable ideal para parejas. Mientras planificas Nochevieja 2027/2028, explora nuestra guía 2027 de la Medina y nuestro refugio solo para adultos (+18).",
       links: [
         {
-          label: "Dónde alojarse en la Medina de Marrakech (Guía 2027)",
-          href: "/es/blog/donde-alojarse-medina-marrakech-elegir-riad/",
+          label: "Guía Marrakech en Invierno y Primavera (Ene–Abr 2027)",
+          href: "/es/blog/marrakech-invierno-primavera-guia/",
         },
         {
           label: "Descubrir la experiencia Solo Adultos (+18)",
@@ -749,6 +766,7 @@ export const newYearBlogData = {
       id: "why-marrakech",
       h2: "Por qué Marrakech es el destino perfecto para recibir el 2028",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Terraza en la azotea de Pure House Marrakech con vistas panorámicas a la Medina",
       paragraphs: [
@@ -763,6 +781,7 @@ export const newYearBlogData = {
       id: "medina-atmosphere",
       h2: "La Medina y Jemaa el-Fna en Nochevieja: festividad y refugio",
       image: "/images/aerial-view-luxury-riad-marrakech-medina.webp",
+      imageClass: "object-center",
       imageAlt: "Patio interior simétrico con piscina en Pure House Marrakech",
       paragraphs: [
         "La noche del 31 de diciembre, la plaza Jemaa el-Fna—ubicada a solo 5 minutos a pie de Pure House—despierta con un encanto especial. Músicos locales, narradores de historias, puestos de comida típica y aromas a especias llenan el aire de una alegría contagiosa. Viajeros y locales comparten miradas cómplices en un ambiente festivo muy diferente al bullicio comercial de las ciudades occidentales.",
@@ -776,9 +795,11 @@ export const newYearBlogData = {
       id: "romantic-itinerary",
       h2: "Un plan romántico para fin de año en Pure House Marrakech",
       image: "/images/riad-pure-house-marrakech-retreat-corridor-pool.webp",
+      imageClass: "object-center",
       imageAlt:
         "Pasillo Retreat del Riad Pure House Marrakech, junto a la piscina",
       secondaryImage: "/images/riad-pure-house-marrakech-retreat-room.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt:
         "Tranquila habitación Retreat del Riad Pure House Marrakech",
       paragraphs: [
@@ -844,6 +865,7 @@ export const newYearBlogData = {
           description:
             "Habitaciones acogedoras y luminosas, perfectas para parejas que buscan descanso en un entorno de sobria elegancia.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Habitación estándar en Pure House Marrakech con diseño tradicional",
         },
@@ -853,6 +875,7 @@ export const newYearBlogData = {
           description:
             "Amplios espacios que combinan detalles artesanales marroquíes, camas king-size y elegantes baños de tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Habitación deluxe con decoración marroquí tradicional, Riad Pure House Marrakech",
         },
@@ -862,6 +885,7 @@ export const newYearBlogData = {
           description:
             "Nuestras opciones más exclusivas, con salón independiente, ambiente sumamente romántico y máxima privacidad.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Elegante suite del Riad Pure House Marrakech, en la Medina",
         },

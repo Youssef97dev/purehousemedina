@@ -115,7 +115,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
             fill
             priority
             sizes="100vw"
-            className="object-cover opacity-35 scale-105 transition-transform duration-1000 ease-out"
+            className={`object-cover ${data.heroImageClass || "object-center"} opacity-35 scale-105 transition-transform duration-1000 ease-out`}
           />
         </div>
 
@@ -335,7 +335,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                   alt={data.whyMarrakech.imageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 700px"
-                  className="object-cover"
+                  className={`object-cover ${data.whyMarrakech.imageClass || "object-center"}`}
                   loading="lazy"
                 />
               </div>
@@ -367,7 +367,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                   alt={data.medinaAtmosphere.imageAlt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 700px"
-                  className="object-cover"
+                  className={`object-cover ${data.medinaAtmosphere.imageClass || "object-center"}`}
                   loading="lazy"
                 />
               </div>
@@ -401,7 +401,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                     alt={data.romanticPlan.imageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, 350px"
-                    className="object-cover"
+                    className={`object-cover ${data.romanticPlan.imageClass || "object-center"}`}
                     loading="lazy"
                   />
                 </div>
@@ -411,7 +411,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                     alt={data.romanticPlan.secondaryImageAlt}
                     fill
                     sizes="(max-width: 640px) 100vw, 350px"
-                    className="object-cover"
+                    className={`object-cover ${data.romanticPlan.secondaryImageClass || "object-center"}`}
                     loading="lazy"
                   />
                 </div>
@@ -509,7 +509,7 @@ export default function NewYearBlogPost({ data, locale = "en" }) {
                         alt={room.imageAlt}
                         fill
                         sizes="(max-width: 768px) 100vw, 300px"
-                        className="object-cover"
+                        className={`object-cover ${room.imageClass || "object-center"}`}
                         loading="lazy"
                       />
                     </div>

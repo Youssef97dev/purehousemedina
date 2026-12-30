@@ -16,7 +16,9 @@ const QUICK_FACTS = {
     links: [
       { href: "/adults-only/", label: "Explore our Adults-Only Retreat" },
       { href: "/suites/", label: "View Luxury Suites" },
-      { href: "/blog/where-to-stay-in-marrakech-medina/", label: "Read our Medina Guide" },
+      { href: "/blog/marrakech-winter-spring-guide/", label: "Winter & Spring 2027 Guide" },
+      { href: "/blog/honeymoon-romantic-riads-marrakech/", label: "Honeymoon & Couples Guide" },
+      { href: "/blog/marrakech-3-day-itinerary-medina/", label: "3- & 4-Day Medina Itinerary" },
     ],
   },
   fr: {
@@ -32,7 +34,9 @@ const QUICK_FACTS = {
     links: [
       { href: "/fr/adults-only/", label: "Découvrir l’expérience Adults-Only" },
       { href: "/fr/suites/", label: "Voir les Suites de Luxe" },
-      { href: "/fr/blog/ou-loger-medina-marrakech-choisir-riad/", label: "Guide : où dormir en Médina" },
+      { href: "/fr/blog/marrakech-hiver-printemps-guide/", label: "Guide Hiver & Printemps 2027" },
+      { href: "/fr/blog/meilleur-riad-marrakech/", label: "Meilleur Riad pour Couples" },
+      { href: "/fr/blog/itineraire-marrakech-3-jours-medina/", label: "Itinéraire 3 & 4 Jours" },
     ],
   },
   es: {
@@ -48,7 +52,9 @@ const QUICK_FACTS = {
     links: [
       { href: "/es/solo-adultos/", label: "Explorar la experiencia Solo Adultos" },
       { href: "/es/suites/", label: "Ver Suites de Lujo" },
-      { href: "/es/blog/donde-alojarse-medina-marrakech-elegir-riad/", label: "Guía: dónde alojarse en la Medina" },
+      { href: "/es/blog/marrakech-invierno-primavera-guia/", label: "Guía Invierno y Primavera 2027" },
+      { href: "/es/blog/mejores-riads-marrakech/", label: "Mejores Riads para Parejas" },
+      { href: "/es/blog/itinerario-marrakech-3-dias-medina/", label: "Itinerario 3 y 4 Días" },
     ],
   },
 };

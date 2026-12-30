@@ -832,3 +832,124 @@ export function getGalleryJsonLd({
     ],
   };
 }
+
+export function getEditorialGuideJsonLd(data, locale = "en") {
+  const baseUrl = "https://purehousemarrakech.com";
+  const postUrl = data.canonicalUrl;
+
+  const faqEntities = (data.faq?.items || []).map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  }));
+
+  const graph = [
+    {
+      "@type": "Organization",
+      "@id": `${baseUrl}/#organization`,
+      name: "Pure House Marrakech",
+      url: baseUrl,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${baseUrl}/#logo`,
+        url: `${baseUrl}/riad/riad-logo-gray.png`,
+        caption: "Pure House Marrakech",
+      },
+      sameAs: [
+        "https://www.instagram.com/pure_house_marrakech",
+        "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
+      ],
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: "+212682225235",
+          contactType: "reservations",
+          availableLanguage: ["en", "fr", "es"],
+        },
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${baseUrl}/#website`,
+      url: baseUrl,
+      name: "Pure House Marrakech",
+      inLanguage: locale,
+      publisher: { "@id": `${baseUrl}/#organization` },
+    },
+    {
+      "@type": "Hotel",
+      additionalType: "https://schema.org/LodgingBusiness",
+      "@id": `${baseUrl}/#hotel`,
+      name: "Pure House Marrakech",
+      description:
+        "Pure House Marrakech is an adults-only (18+) luxury boutique riad in the Marrakech Medina, 500 m from Jemaa el-Fna, featuring a courtyard plunge pool, private traditional hammam, and panoramic rooftop terrace.",
+      url: baseUrl,
+      image: [
+        `${baseUrl}/images/pure-house-marrakech-luxury-riad-courtyard.webp`,
+        `${baseUrl}/images/pure-house-marrakech-rooftop-terrace-medina.webp`,
+        `${baseUrl}/images/king-suite-honeymoon-riad-marrakech-pure-house.webp`,
+      ],
+      telephone: "+212682225235",
+      email: "reservations@purehousemarrakech.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "16 Derb Abou El Fdail",
+        addressLocality: "Marrakech",
+        postalCode: "40000",
+        addressCountry: "MA",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 31.625729913736237,
+        longitude: -7.986598584656735,
+      },
+      hasMap: "https://maps.app.goo.gl/KKjtKS4jqiuKYuzm9",
+      availableLanguage: ["English", "French", "Spanish"],
+      priceRange: "From €230 per night",
+      checkinTime: "15:00",
+      checkoutTime: "12:00",
+      parentOrganization: { "@id": `${baseUrl}/#organization` },
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": `${postUrl}#article`,
+      isPartOf: { "@type": "WebPage", "@id": postUrl },
+      headline: data.h1,
+      description: data.metaDescription,
+      image: `${baseUrl}${data.heroImage}`,
+      inLanguage: locale,
+      mainEntityOfPage: postUrl,
+      datePublished: data.publishDate,
+      dateModified: data.modifiedDate,
+      author: { "@id": `${baseUrl}/#organization` },
+      publisher: { "@id": `${baseUrl}/#organization` },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${postUrl}#breadcrumb`,
+      itemListElement: data.breadcrumbs.map((crumb, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: crumb.name,
+        item: crumb.url,
+      })),
+    },
+    ...(faqEntities.length > 0
+      ? [
+          {
+            "@type": "FAQPage",
+            "@id": `${postUrl}#faq`,
+            mainEntity: faqEntities,
+          },
+        ]
+      : []),
+  ];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": graph,
+  };
+}

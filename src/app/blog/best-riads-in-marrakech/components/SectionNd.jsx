@@ -94,7 +94,7 @@ const SectionNd = () => {
               title="Pure House Marrakech: A Premium Luxury Riad Experience"
               width={1500}
               height={1500}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-center"
             />
           </div>
         </div>

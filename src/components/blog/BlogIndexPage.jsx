@@ -371,7 +371,7 @@ export default function BlogIndexPage({ data, locale = "en", allLocalesData }) {
                     fill
                     sizes="(max-width: 1024px) 100vw, 60vw"
                     priority
-                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className={`object-cover ${featuredArticle.imageClass || "object-center"} group-hover:scale-105 transition-transform duration-700 ease-out`}
                   />
                   <div className="absolute top-4 left-4 z-10 flex items-center gap-2">
                     <span className="px-3 py-1 bg-[#2a2725]/85 backdrop-blur-sm text-[#f7f5f2] text-[11px] uppercase tracking-[0.2em] rounded-full font-medium">
@@ -499,7 +499,7 @@ export default function BlogIndexPage({ data, locale = "en", allLocalesData }) {
                         alt={article.imageAlt || article.title}
                         fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                        className={`object-cover ${article.imageClass || "object-center"} group-hover:scale-105 transition-transform duration-700 ease-out`}
                       />
                       {/* Top Badges */}
                       <div className="absolute top-3 left-3 z-10 flex items-center gap-2">

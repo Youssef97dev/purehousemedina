@@ -48,6 +48,7 @@ export const whereToStayMedinaBlogData = {
     heroSubtitle:
       "Navigate the historic Medina with confidence. Discover why staying in an authentic riad defines the Marrakech experience, how to pick the ideal neighborhood, and why an adults-only sanctuary ensures restorative peace.",
     heroImage: "/images/pure-house-marrakech-luxury-riad-courtyard.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Serene sunlit central courtyard and emerald pool at Pure House Marrakech riad",
     ctaCheckAvailability: "Check Availability",
@@ -103,6 +104,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-vs-new-town",
       h2: "Medina Riad vs. New Town Hotel: Why the Old City Reigns Supreme",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Panoramic view of Marrakech Medina rooftops and historic skyline bathed in golden sunlight",
       paragraphs: [
@@ -117,6 +119,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-neighborhoods",
       h2: "Marrakech Medina Neighborhoods: Where to Base Yourself",
       image: "/images/riad-marrakech-medina-interior-lounge-table-chair.webp",
+      imageClass: "object-center",
       imageAlt:
         "Traditional Moroccan riad interior with a table and chair, Riad Pure House Marrakech",
       paragraphs: [
@@ -134,10 +137,12 @@ export const whereToStayMedinaBlogData = {
       h2: "Understanding Riad Architecture: The Sanctuary Concept",
       image:
         "/images/riad-marrakech-medina-courtyard-decorative-pool-table.webp",
+      imageClass: "object-center",
       imageAlt:
         "Riad courtyard with a decorative pool and a table at Riad Pure House Marrakech, Medina",
       secondaryImage:
         "/images/riad-marrakech-medina-terrace-decorative-pool-tables.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt:
         "Riad terrace with a decorative pool and tables at Riad Pure House Marrakech, Medina",
       paragraphs: [
@@ -192,6 +197,7 @@ export const whereToStayMedinaBlogData = {
       id: "pure-house-spotlight",
       h2: "Pure House Marrakech: The Adult-Only Benchmark in the Medina",
       image: "/images/riad-marrakech-medina-terrace-guest-rooms.webp",
+      imageClass: "object-center",
       imageAlt:
         "Riad terrace overlooking the guest rooms at Riad Pure House Marrakech in the Medina",
       paragraphs: [
@@ -271,6 +277,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Intimate, peaceful rooms ideal for travelers seeking refined minimalist aesthetics, comfortable king bedding, and restorative sleep.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Standard room interior at Pure House with traditional Moroccan craftsmanship",
         },
@@ -280,6 +287,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Spacious quarters blending traditional plasterwork with contemporary comforts, bespoke Moroccan furnishings, and luminous tadelakt en-suite baths.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Deluxe room with traditional Moroccan décor at Riad Pure House Marrakech",
         },
@@ -289,6 +297,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Our premier suites offering generous seating areas, romantic candlelit ambiance, private dressing spaces, and top-tier luxury amenities.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Luxury suite room at Riad Pure House Marrakech in the Medina",
         },
@@ -420,6 +429,7 @@ export const whereToStayMedinaBlogData = {
     heroSubtitle:
       "Explorez la Médina historique en toute sérénité. Découvrez pourquoi séjourner dans un riad authentique sublime votre voyage, comment choisir le meilleur quartier et pourquoi un havre réservé aux adultes garantit un repos absolu.",
     heroImage: "/images/pure-house-marrakech-luxury-riad-courtyard.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Patio central ensoleillé avec piscine émeraude au riad Pure House Marrakech",
     ctaCheckAvailability: "Vérifier la Disponibilité",
@@ -475,6 +485,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-vs-new-town",
       h2: "Riad en Médina vs Hôtel Moderne : Pourquoi Choisir la Cité Historique",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Vue panoramique sur les toits de la Médina de Marrakech au coucher du soleil",
       paragraphs: [
@@ -489,6 +500,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-neighborhoods",
       h2: "Les Quartiers de la Médina : Où Établir Votre Camp de Base",
       image: "/images/riad-marrakech-medina-interior-lounge-table-chair.webp",
+      imageClass: "object-center",
       imageAlt:
         "Intérieur de riad marocain avec table et chaise, Riad Pure House Marrakech, Médina",
       paragraphs: [
@@ -506,10 +518,12 @@ export const whereToStayMedinaBlogData = {
       h2: "L'Architecture du Riad : Le Concept d'un Havre Intérieur",
       image:
         "/images/riad-marrakech-medina-courtyard-decorative-pool-table.webp",
+      imageClass: "object-center",
       imageAlt:
         "Patio du riad avec bassin décoratif et table, Riad Pure House Marrakech, Médina",
       secondaryImage:
         "/images/riad-marrakech-medina-terrace-decorative-pool-tables.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt:
         "Terrasse du riad avec bassin décoratif et tables, Riad Pure House Marrakech, Médina",
       paragraphs: [
@@ -564,6 +578,7 @@ export const whereToStayMedinaBlogData = {
       id: "pure-house-spotlight",
       h2: "Pure House Marrakech : La Référence Adults-Only en Médina",
       image: "/images/riad-marrakech-medina-terrace-guest-rooms.webp",
+      imageClass: "object-center",
       imageAlt:
         "Terrasse du riad avec vue sur les chambres, Riad Pure House Marrakech, Médina",
       paragraphs: [
@@ -643,6 +658,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Chambres douillettes et calmes, idéales pour les voyageurs recherchant épure minimaliste et confort de literie absolu.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Intérieur d'une chambre standard à Pure House avec artisanat marocain",
         },
@@ -652,6 +668,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Volumes généreux mêlant plâtre traditionnel ciselé, mobilier contemporain raffiné et salle de bains privative en tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Chambre Deluxe avec décoration marocaine authentique au Riad Pure House",
         },
@@ -661,6 +678,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Nos hébergements d'exception avec salon spacieux, atmosphère romantique aux chandelles et prestations de grand confort.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt: "Suite luxueuse au Riad Pure House Marrakech en Médina",
         },
       ],
@@ -795,6 +813,7 @@ export const whereToStayMedinaBlogData = {
     heroSubtitle:
       "Explora la Medina histórica con total tranquilidad. Descubre por qué alojarse en un riad auténtico transforma tu viaje, cómo elegir el mejor barrio y por qué un santuario solo para adultos asegura un descanso absoluto.",
     heroImage: "/images/pure-house-marrakech-luxury-riad-courtyard.webp",
+    heroImageClass: "object-center",
     heroImageAlt:
       "Patio central iluminado por el sol con piscina esmeralda en el riad Pure House Marrakech",
     ctaCheckAvailability: "Consultar Disponibilidad",
@@ -850,6 +869,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-vs-new-town",
       h2: "Riad en la Medina vs Hotel Moderno: Por Qué Elegir el Casco Histórico",
       image: "/images/best-riads-marrakech-medina.webp",
+      imageClass: "object-bottom",
       imageAlt:
         "Vista panorámica de las azoteas de la Medina de Marrakech al atardecer",
       paragraphs: [
@@ -864,6 +884,7 @@ export const whereToStayMedinaBlogData = {
       id: "medina-neighborhoods",
       h2: "Barrios de la Medina de Marrakech: Dónde Hospedarte",
       image: "/images/riad-marrakech-medina-interior-lounge-table-chair.webp",
+      imageClass: "object-center",
       imageAlt:
         "Interior de riad marroquí con mesa y silla, Riad Pure House Marrakech, Medina",
       paragraphs: [
@@ -881,10 +902,12 @@ export const whereToStayMedinaBlogData = {
       h2: "Arquitectura del Riad: El Concepto del Santuario Interior",
       image:
         "/images/riad-marrakech-medina-courtyard-decorative-pool-table.webp",
+      imageClass: "object-center",
       imageAlt:
         "Patio del riad con estanque decorativo y mesa, Riad Pure House Marrakech, Medina",
       secondaryImage:
         "/images/riad-marrakech-medina-terrace-decorative-pool-tables.webp",
+      secondaryImageClass: "object-center",
       secondaryImageAlt:
         "Terraza del riad con estanque decorativo y mesas, Riad Pure House Marrakech, Medina",
       paragraphs: [
@@ -939,6 +962,7 @@ export const whereToStayMedinaBlogData = {
       id: "pure-house-spotlight",
       h2: "Pure House Marrakech: El Referente Solo Adultos en la Medina",
       image: "/images/riad-marrakech-medina-terrace-guest-rooms.webp",
+      imageClass: "object-center",
       imageAlt:
         "Terraza del riad con vistas a las habitaciones, Riad Pure House Marrakech, Medina",
       paragraphs: [
@@ -1018,6 +1042,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Habitaciones acogedoras y silenciosas, perfectas para quienes buscan elegancia minimalista y descanso reparador.",
           image: "/images/adults-only-luxury-riad-marrakech-pool.webp",
+          imageClass: "object-bottom",
           imageAlt:
             "Interior de habitación standard en Pure House con artesanía marroquí",
         },
@@ -1027,6 +1052,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Espaciosas estancias que aúnan yeserías tradicionales, mobiliario contemporáneo a medida y baño en tadelakt.",
           image: "/images/riad-pure-house-marrakech-deluxe-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Habitación Deluxe con decoración marroquí en Riad Pure House",
         },
@@ -1036,6 +1062,7 @@ export const whereToStayMedinaBlogData = {
           description:
             "Nuestras estancias más exclusivas, con amplia zona de estar, ambiente romántico a la luz de las velas y máxima privacidad.",
           image: "/images/riad-pure-house-marrakech-suite-room.webp",
+          imageClass: "object-center",
           imageAlt:
             "Suite de lujo en el Riad Pure House Marrakech en la Medina",
         },

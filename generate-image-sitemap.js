@@ -507,6 +507,89 @@ const sitePages = [
       },
     ],
   },
+  {
+    pageUrl: "/blog/marrakech-winter-spring-guide/",
+    lastmod: "2026-12-30",
+    priority: "0.9",
+    images: [
+      {
+        image:
+          "/images/pure-house-marrakech-quiet-adults-only-riad-courtyard-pool-medina.webp",
+        alt: "Sunlit whitewashed courtyard with turquoise plunge pool, trailing greenery, and minimalist lounge seating at Pure House Marrakech, a quiet 18+ adults-only riad in the Medina",
+        title: "Quiet 18+ Riad Courtyard & Plunge Pool at Pure House Marrakech",
+      },
+      {
+        image:
+          "/images/pure-house-marrakech-riad-boutique-dining-room-winter-escape.webp",
+        alt: "Intimate marble dining table for two beneath a wooden pendant lamp inside Pure House Marrakech, ideal for a cozy winter or Valentine's escape in the Marrakech Medina",
+        title:
+          "Boutique Indoor Dining for Two at Pure House Marrakech | Winter & Valentine's Escape",
+      },
+      {
+        image:
+          "/images/pure-house-marrakech-sunny-rooftop-terrace-dining-winter-spring.webp",
+        alt: "Long rustic wooden dining table and woven chairs on the sunny whitewashed rooftop terrace with green scalloped umbrellas and cacti at Pure House Marrakech, enjoying clear winter-spring skies",
+        title:
+          "Sunny Rooftop Terrace Dining at Pure House Marrakech | Winter & Spring Guide",
+      },
+    ],
+  },
+  {
+    pageUrl: "/blog/marrakech-3-day-itinerary-medina/",
+    lastmod: "2026-12-30",
+    priority: "0.9",
+    images: [
+      {
+        image:
+          "/images/pure-house-marrakech-medina-riad-courtyard-rooftop-terrace.webp",
+        alt: "Sunlit natural stone courtyard with wooden French doors, climbing greenery, and cacti leading up to the whitewashed rooftop terrace with a green scalloped umbrella and dining area at Pure House Marrakech",
+        title:
+          "Sunlit Courtyard & Rooftop Terrace at Pure House Marrakech | Medina Riad",
+      },
+      {
+        image:
+          "/images/koutoubia-mosque-marrakech-medina-souk-sunset-3-day-itinerary.jfif",
+        alt: "Warm sunset view down a lively Marrakech Medina souk street lined with brass lanterns and Moroccan rugs leading toward the illuminated Koutoubia Mosque minaret",
+        title:
+          "Koutoubia Mosque & Medina Souk at Sunset | Marrakech 3-Day Itinerary",
+      },
+      {
+        image:
+          "/images/mouassine-museum-art-gallery-marrakech-medina-3-day-itinerary.jfif",
+        alt: "Interior hallway of the Mouassine Museum in the Marrakech Medina featuring traditional Moroccan zellige tile arches, cedar wood ceilings, terracotta walls, and contemporary artwork",
+        title:
+          "Mouassine Museum & Art Gallery in the Medina | Marrakech 3-Day Itinerary",
+      },
+    ],
+  },
+  {
+    pageUrl: "/blog/honeymoon-romantic-riads-marrakech/",
+    lastmod: "2026-12-30",
+    priority: "0.9",
+    images: [
+      {
+        image:
+          "/images/pure-house-marrakech-romantic-couples-suite-evening-lighting.webp",
+        alt: "Intimate evening view of a minimalist couples suite at Pure House Marrakech with crisp white bedding, soft warm woven pendant lighting, framed contemporary art, and a dark wood writing desk",
+        title:
+          "Intimate Minimalist Couples Suite at Evening | Pure House Marrakech",
+      },
+      {
+        image:
+          "/images/pure-house-marrakech-luxury-honeymoon-suite-red-bedding-medina.webp",
+        alt: "Romantic luxury suite at Pure House Marrakech featuring a raised king bed with deep red bedding, woven pendant lights, warm framed portrait art, and a beige armchair lounge beside wooden French doors",
+        title:
+          "Luxury Honeymoon Suite with Lounge at Pure House Marrakech | Couples Escape",
+      },
+      {
+        image:
+          "/images/pure-house-marrakech-honeymoon-riad-rooftop-sun-loungers.webp",
+        alt: "Dark wood rooftop sun loungers with soft cushions, rolled grey towels, white wrought-iron bistro seating, cacti, and a green scalloped umbrella on the quiet 18+ terrace at Pure House Marrakech",
+        title:
+          "Private Rooftop Sun Loungers at Pure House Marrakech | Romantic 18+ Riad",
+      },
+    ],
+  },
 ];
 
 // Build the XML structure
