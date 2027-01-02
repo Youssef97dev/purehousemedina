@@ -8,13 +8,13 @@ import WhyChooseUs from "@/components/home/WhyChooseUs";
 import LocationGuide from "@/components/home/LocationGuide";
 import Attractions from "@/components/home/Attractions";
 import FaqSection from "@/components/home/FaqSection";
-import BookingCtaBand from "@/components/home/BookingCtaBand";
+//import BookingCtaBand from "@/components/home/BookingCtaBand";
 import Map from "./Map";
 import Footer from "./Footer";
 import ButtonWtsp from "@/components/ButtonWtsp";
 import GoogleReviews from "@/components/GoogleReviews";
 import ButtonBook from "@/components/ButtonBook";
-import NewYearPopup from "@/components/home/NewYearPopup";
+//import NewYearPopup from "@/components/home/NewYearPopup";
 
 const Loader = () => {
   return (
@@ -43,7 +43,7 @@ const Loader = () => {
         <ButtonWtsp />
       </div>
       <ButtonBook text={"Reservar ahora"} />
-      <NewYearPopup locale="es" />
+      {/*<NewYearPopup locale="es" />*/}
     </div>
   );
 };
